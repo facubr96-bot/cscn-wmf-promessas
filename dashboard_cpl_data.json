@@ -1,5 +1,5 @@
 {
-  "generated_at": "28/11/2026 17:01",
+  "generated_at": "28/11/2026 17:21",
   "today": "28/11/2026",
   "total": 461,
   "items": [
@@ -3866,7 +3866,7 @@
       "criticidad": "Critico",
       "reason": "Drop In",
       "run_out_date": "08/03/2027",
-      "wmf_promise": "",
+      "wmf_promise": "04/12/2026",
       "created": "29/06/2026",
       "estado": "Finalizado",
       "planner": "Titon Facundo",
