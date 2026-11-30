@@ -3363,8 +3363,8 @@ const SHP_ESTADOS = ["Atrasado", "Sin dato P44", "En tránsito", "Futuro", "OK",
 const SHP_ESTADO_BADGE = { "Atrasado": "badge-red", "Sin dato P44": "badge-amber", "En tránsito": "badge-blue", "Futuro": "badge-gray", "OK": "badge-green", "OK (manual)": "badge-green" };
 const SHP_ESTADO_TONE = { "Atrasado": "red", "Sin dato P44": "amber", "En tránsito": "gray", "Futuro": "gray", "OK": "green", "OK (manual)": "green" };
 const SHP_COLS = [
-  { key: "estado", label: "Estado", tip: "OK: entrega no P44 ou entrega confirmada no OTM. OK (manual): Real Completed carregado por um editor. Futuro: early pickup depois de hoje. Atrasado: fim planejado do shipment (OTM) vencido sem entrega, ou pickup vencido sem shipment. En transito: o resto. Sin dato P44: Coleta com shipment no OTM sem registro no P44 (sem rastreio). Nao implica atraso." },
-  { key: "dias_atraso", label: "Dias atraso" },
+  { key: "estado", label: "Estado", tip: "Regra pela EARLY PICKUP (desde 30/11/2026; o Fim planejado OTM e so informativo). OK: entrega no P44 ou entrega confirmada no OTM. OK (manual): Real Completed carregado por um editor. En transito: coleta confirmada (Coleta OTM confirmada ou evento de pickup no P44 na parada do proveedor) sem entrega. Sin dato P44: early pickup vencido, sem coleta confirmada, com shipment no OTM mas sem registro no P44 (sem rastreio). Atrasado: early pickup vencido sem evidencia de coleta. Futuro: early pickup hoje ou depois, sem coleta." },
+  { key: "dias_atraso", label: "Dias atraso", tip: "Dias uteis (seg-sex sem feriados nacionais BR) desde o early pickup, minimo 1. Em Atrasado e em Sin dato P44 (dias sem rastreio)." },
   { key: "supplier_code", label: "Cod." },
   { key: "supplier_name", label: "Proveedor" },
   { key: "planejador", label: "Planejador" },
@@ -3383,7 +3383,7 @@ const SHP_COLS = [
   { key: "revisado", label: "Revisado" },
   { key: "nfe_pend", label: "NF-e pendentes", tip: "NF-e emitidas pelo proveedor (Validador) e ainda nao recebidas (portal 3E / 101 SAP). E por proveedor, nao por coleta: se repete em todas as linhas do proveedor." },
 ];
-const SHP_SIN_DATO_TIP = "Coleta com shipment no OTM sem registro no P44 (sem rastreio). Nao implica atraso.";
+const SHP_SIN_DATO_TIP = "Early pickup vencido, sem coleta confirmada no OTM, com shipment no OTM mas sem registro no P44 (sem rastreio): nao da para saber se saiu. Nao conta como Atrasado; Dias atraso = dias uteis sem rastreio.";
 const SHP_DATE_KEYS = new Set(["early_pickup", "otm_fim_planejado", "p44_completed", "real_completed"]);
 let shpEstadoFilter = "";
 let shpUrgFilter = false;   // KPI "Past Due + Ship <=5d uteis SEM coleta" clicado
@@ -3539,7 +3539,8 @@ function shpCell(r, key) {
     case "estado":
       return `<td><span class="badge ${SHP_ESTADO_BADGE[v] || "badge-gray"}"${v === "Sin dato P44" ? ` title="${SHP_SIN_DATO_TIP}"` : ""}>${shpEsc(v)}</span></td>`;
     case "dias_atraso":
-      return `<td style="${v ? "color:var(--red); font-weight:700;" : ""}">${v ?? ""}</td>`;
+      // Atrasado em vermelho; Sin dato P44 (dias sem rastreio) em ambar
+      return `<td style="${v ? `color:var(${r.estado === "Atrasado" ? "--red" : "--amber"}); font-weight:700;` : ""}">${v ?? ""}</td>`;
     case "supplier_name":
       return `<td class="truncate" title="${shpEsc(v)}">${shpEsc(v)}</td>`;
     case "planejador":
@@ -3680,7 +3681,8 @@ function renderShipmentsView() {
   document.getElementById("shpNoteShip").innerHTML =
     "Uma linha por <b>Order Release</b> (OTM so tem o trecho proveedor → 3E; Cordoba aparece como AETC). "
     + `<b>Sin dato P44</b>: ${SHP_SIN_DATO_TIP} `
-    + "<b>Atrasado</b>: fim planejado do shipment (OTM) vencido sem entrega no P44, ou pickup vencido sem shipment. "
+    + "Estado pela <b>early pickup</b> (data de coleta), nao pelo Fim planejado OTM. <b>En transito</b>: coleta confirmada (Coleta OTM ou pickup no P44 na parada do proveedor; milk run: nessa parada ou numa posterior) e sem entrega. "
+    + "<b>Atrasado</b>: early pickup vencido sem evidencia de coleta; Dias atraso em dias uteis (minimo 1). <b>Futuro</b>: early pickup hoje ou depois, ainda sem coleta. "
     + `<b>NF-e pendentes</b> (por proveedor): portal 3E com dados ate ${shpEsc((shpData.receipts_cutoff || {}).portal_3e || "?")} e SAP ate ${shpEsc((shpData.receipts_cutoff || {}).sap_101 || "?")}; `
     + "NF-e recentes podem ja ter chegado e o Validador nao recebe cancelamentos. "
     + "<b>OK (manual)</b>: um editor carregou o Real Completed; se o P44 diz outra data aparece \"≠ P44\" e o valor manual prevalece. <b>Revisado</b> nao muda o estado.";
