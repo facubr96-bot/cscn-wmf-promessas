@@ -361,23 +361,16 @@
   #cplColPop .cpl-pop-foot .btn-primary { background: var(--red); color: var(--white); border-color: var(--red); }
   #cplColPop .cpl-pop-foot .btn:disabled { opacity: .45; cursor: not-allowed; }
 
-  /* ---- Programacao CSCN por meses ---- */
-  #progPanel { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); box-shadow: var(--shadow); padding: 10px 14px; margin: 10px 0 0; }
-  #progPanel .prog-head { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
-  #progPanel h2 { margin:0; font-size:12.5px; font-weight:600; color: var(--gray-900); position:relative; padding-bottom:5px; }
-  #progPanel h2::after { content:""; position:absolute; left:0; bottom:0; width:34px; height:2px; background:var(--red); }
-  #progPanel .prog-chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; align-items:center; }
-  #progPanel .prog-chip { border:1px solid var(--gray-300); background:var(--white); color:var(--gray-700); padding:5px 12px; border-radius:14px; cursor:pointer; font-size:12px; font-family:inherit; }
-  #progPanel .prog-chip:hover { border-color: var(--gray-500); }
-  #progPanel .prog-chip.on { background: var(--black); color: var(--white); border-color: var(--black); }
-  #progPanel .prog-chip.pd.on { background: var(--red); border-color: var(--red); }
-  #progPanel .prog-chip small { opacity:.75; margin-left:5px; }
-  #progPanel .prog-tot { display:flex; gap:22px; flex-wrap:wrap; align-items:baseline; }
-  #progPanel .prog-tot .n { font-size:22px; font-weight:600; color: var(--black); }
-  #progPanel .prog-tot .l { font-size:11px; color: var(--gray-500); display:block; }
-  #progPanel .prog-opts { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--gray-700); margin-top:6px; align-items:center; }
-  #progPanel .prog-opts label { cursor:pointer; display:inline-flex; gap:4px; align-items:center; }
+  /* ---- Programacao CSCN por meses (lista desplegable) ---- */
+  #progPanel { display:none; position:absolute; top:calc(100% + 4px); left:0; z-index:60; background:#fff; border:1px solid var(--gray-300); border-radius:var(--radius); padding:8px 10px; min-width:270px; max-height:420px; overflow:auto; box-shadow:0 4px 12px rgba(0,0,0,.15); }
+  #progPanel .prog-sec { font-size:11px; color:var(--gray-500); margin:6px 0 3px; text-transform:uppercase; letter-spacing:.3px; }
+  #progPanel label.prog-row { display:flex; align-items:center; gap:7px; padding:3px 2px; cursor:pointer; font-size:12.5px; white-space:nowrap; }
+  #progPanel label.prog-row:hover { background:var(--gray-100); }
+  #progPanel label.prog-row .q { margin-left:auto; color:var(--gray-500); font-size:11.5px; padding-left:14px; }
+  #progPanel .prog-foot { display:flex; gap:12px; margin-top:6px; padding-top:6px; border-top:1px solid var(--gray-100); }
   #progPanel .prog-link { background:none; border:none; color:var(--red); cursor:pointer; font-size:12px; padding:0; text-decoration:underline; font-family:inherit; }
+  #progSummary { font-size:12px; color:var(--gray-900); background:var(--white); border:1px solid var(--gray-300); border-radius:var(--radius); padding:6px 10px; display:none; white-space:nowrap; }
+  #progSummary b { font-size:13px; }
 </style>
 </head>
 <body>
@@ -503,25 +496,6 @@
     </div>
 
 
-    <div id="progPanel">
-      <div class="prog-head">
-        <h2>Programacao CSCN por mes</h2>
-        <span id="progScope" style="font-size:11px;color:var(--gray-500);"></span>
-      </div>
-      <div class="prog-chips" id="progChips"></div>
-      <div class="prog-tot" id="progTot"></div>
-      <div class="prog-opts">
-        <span>Tipos:</span>
-        <label><input type="checkbox" data-ptype="Firm" checked> Firm</label>
-        <label><input type="checkbox" data-ptype="Planning" checked> Planning</label>
-        <label><input type="checkbox" data-ptype="Fab Auth" checked> Fab Auth</label>
-        <span style="margin-left:8px;"></span>
-        <label title="Mostra na tabela so os PN que tem programacao nos periodos marcados"><input type="checkbox" id="progFilterTable"> Filtrar a tabela por estes PN</label>
-        <button class="prog-link" id="progClear" type="button">Limpar</button>
-        <button class="prog-link" id="progAll" type="button">Marcar todos</button>
-      </div>
-    </div>
-
     <div class="toolbar">
       <input type="text" id="searchPn" placeholder="Buscar PN...">
       <input type="text" id="searchSupplier" placeholder="Buscar proveedor...">
@@ -535,6 +509,11 @@
         <button type="button" class="btn" id="statusP44Btn">Status P44</button>
         <div id="statusP44Panel" style="display:none; position:absolute; top:calc(100% + 4px); left:0; z-index:50; background:#fff; border:1px solid var(--gray-300); border-radius:var(--radius); padding:8px; min-width:220px; max-height:280px; overflow:auto; box-shadow:0 4px 12px rgba(0,0,0,.15);"></div>
       </div>
+      <div id="progDropdown" style="position:relative;">
+        <button type="button" class="btn" id="progBtn">Programacao CSCN</button>
+        <div id="progPanel"></div>
+      </div>
+      <span id="progSummary"></span>
       <div id="colsDropdown" style="position:relative;">
         <button type="button" class="btn" id="colsBtn">Colunas</button>
         <div id="colsPanel" style="display:none; position:absolute; top:calc(100% + 4px); left:0; z-index:60; background:#fff; border:1px solid var(--gray-300); border-radius:var(--radius); padding:8px; min-width:240px; max-height:340px; overflow:auto; box-shadow:0 4px 12px rgba(0,0,0,.15);"></div>
@@ -1277,39 +1256,41 @@ function progCompute() {
   });
   return { tot, qty, nLines, selPns, byType };
 }
+function progSorted(arr) { return [...arr].sort((a, b) => a === "PD" ? -1 : b === "PD" ? 1 : a.localeCompare(b)); }
 function renderProg() {
   const panel = document.getElementById("progPanel"); if (!panel) return;
   const { tot, qty, nLines, selPns, byType } = progCompute();
   progPnSet = progFilterTable && progSel.size ? selPns : null;
-  document.getElementById("progScope").textContent = `Planta ${plant.toUpperCase()} · destino ${plantaNome(plantaDest)}` + (rawLinesCache ? "" : " · carregando linhas...");
-  const keys = [...tot.keys()].sort((a, b) => a === "PD" ? -1 : b === "PD" ? 1 : a.localeCompare(b));
+  const keys = progSorted(tot.keys());
   if (!keys.includes("PD")) keys.unshift("PD");
   const fmt = n => Math.round(n).toLocaleString("pt-BR");
-  document.getElementById("progChips").innerHTML = keys.map(k => {
-    const o = tot.get(k) || { qty: 0, pns: new Set() };
-    return `<button type="button" class="prog-chip ${k === "PD" ? "pd" : ""} ${progSel.has(k) ? "on" : ""}" data-pk="${k}">${progLabel(k)}<small>${fmt(o.qty)}</small></button>`;
-  }).join("");
-  document.getElementById("progTot").innerHTML = progSel.size ? `
-    <div><span class="n">${fmt(qty)}</span><span class="l">pecas programadas</span></div>
-    <div><span class="n">${fmt(selPns.size)}</span><span class="l">PN distintos</span></div>
-    <div><span class="n">${fmt(nLines)}</span><span class="l">linhas CSCN</span></div>
-    <div style="font-size:11.5px;color:var(--gray-700);">${[...progSel].sort((a, b) => a === "PD" ? -1 : b === "PD" ? 1 : a.localeCompare(b)).map(progLabel).join(" + ")}
-      <span style="display:block;color:var(--gray-500);">${Object.entries(byType).map(([t, v]) => t + ": " + fmt(v)).join(" · ")}</span></div>`
-    : `<span style="color:var(--gray-500);font-size:12px;">Marque Past Due e/ou os meses para ver o total de pecas programadas no CSCN.</span>`;
-  panel.querySelectorAll(".prog-chip").forEach(b => b.onclick = () => {
-    const k = b.dataset.pk; progSel.has(k) ? progSel.delete(k) : progSel.add(k); progRefresh();
-  });
-}
-function progRefresh() { renderProg(); if (progFilterTable) renderTable(); }
-document.addEventListener("DOMContentLoaded", () => {});
-(function progInit() {
-  const p = document.getElementById("progPanel"); if (!p) return;
-  p.querySelectorAll("[data-ptype]").forEach(cb => cb.onchange = () => {
-    cb.checked ? progTypes.add(cb.dataset.ptype) : progTypes.delete(cb.dataset.ptype); progRefresh();
-  });
+  panel.innerHTML =
+    `<div class="prog-sec">Periodo (Planta ${plant.toUpperCase()})${rawLinesCache ? "" : " - carregando..."}</div>` +
+    keys.map(k => `<label class="prog-row"><input type="checkbox" data-pk="${k}" ${progSel.has(k) ? "checked" : ""}> ${progLabel(k)}<span class="q">${fmt((tot.get(k) || { qty: 0 }).qty)}</span></label>`).join("") +
+    `<div class="prog-sec">Tipos</div>` +
+    ["Firm", "Planning", "Fab Auth"].map(t => `<label class="prog-row"><input type="checkbox" data-ptype="${t}" ${progTypes.has(t) ? "checked" : ""}> ${t}</label>`).join("") +
+    `<div class="prog-sec">Tabela</div><label class="prog-row"><input type="checkbox" id="progFilterTable" ${progFilterTable ? "checked" : ""}> Mostrar so PN com programacao</label>` +
+    `<div class="prog-foot"><button class="prog-link" id="progAll" type="button">Marcar todos</button><button class="prog-link" id="progClear" type="button">Limpar</button></div>`;
+  panel.querySelectorAll("[data-pk]").forEach(cb => cb.onchange = () => { cb.checked ? progSel.add(cb.dataset.pk) : progSel.delete(cb.dataset.pk); progRefresh(); });
+  panel.querySelectorAll("[data-ptype]").forEach(cb => cb.onchange = () => { cb.checked ? progTypes.add(cb.dataset.ptype) : progTypes.delete(cb.dataset.ptype); progRefresh(); });
   document.getElementById("progFilterTable").onchange = e => { progFilterTable = e.target.checked; progRefresh(); renderTable(); };
   document.getElementById("progClear").onclick = () => { progSel.clear(); progRefresh(); };
-  document.getElementById("progAll").onclick = () => { const { tot } = progCompute(); [...tot.keys()].forEach(k => progSel.add(k)); progSel.add("PD"); progRefresh(); };
+  document.getElementById("progAll").onclick = () => { keys.forEach(k => progSel.add(k)); progRefresh(); };
+  const btn = document.getElementById("progBtn");
+  btn.textContent = progSel.size ? `Programacao CSCN (${progSel.size})` : "Programacao CSCN";
+  const sum = document.getElementById("progSummary");
+  if (progSel.size) {
+    sum.style.display = "";
+    sum.title = progSorted(progSel).map(progLabel).join(" + ") + " | " + Object.entries(byType).map(([t, v]) => t + ": " + fmt(v)).join(" · ") + " | " + fmt(nLines) + " linhas";
+    sum.innerHTML = `<b>${fmt(qty)}</b> pecas · <b>${fmt(selPns.size)}</b> PN <span style="color:var(--gray-500);">(${progSorted(progSel).map(progLabel).join(" + ")})</span>`;
+  } else sum.style.display = "none";
+}
+function progRefresh() { renderProg(); if (progFilterTable) renderTable(); }
+(function progInit() {
+  const btn = document.getElementById("progBtn"), panel = document.getElementById("progPanel");
+  btn.onclick = e => { e.stopPropagation(); panel.style.display = panel.style.display === "block" ? "none" : "block"; };
+  panel.addEventListener("click", e => e.stopPropagation());
+  document.addEventListener("click", () => { panel.style.display = "none"; });
 })();
 
 // ---------- Render KPIs ----------
