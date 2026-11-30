@@ -1,0 +1,45 @@
+{
+  "supplier_code": "BNL72",
+  "supplier_name": "METALURGICA FIMAC LTDA",
+  "semana": "2026-W49",
+  "enviado_em": "2026-11-30T11:46:42.958Z",
+  "itens": [
+    {
+      "part_number": "92678897",
+      "supplier_code": "BNL72",
+      "supplier_name": "METALURGICA FIMAC LTDA",
+      "ship_date": "09/11/2026",
+      "past_due_wmf": true,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000141057-001",
+      "semana": "2026-W49",
+      "entrega_confirmada": true,
+      "data_coleta": "17/11/2026",
+      "nfe_enviada": "139519",
+      "qty_confirmada": 18,
+      "data_promessa": "",
+      "qty_prometida": null,
+      "comentario": "foi solicitado  por e-mail o cancelamento de 2 peças, foi respondido com aceite"
+    },
+    {
+      "part_number": "87493681",
+      "supplier_code": "BNL72",
+      "supplier_name": "METALURGICA FIMAC LTDA",
+      "ship_date": "28/12/2026",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000140390-001",
+      "semana": "2026-W49",
+      "entrega_confirmada": true,
+      "data_coleta": "10/08/2026",
+      "nfe_enviada": "139396-139600",
+      "qty_confirmada": null,
+      "data_promessa": "09/12/2026",
+      "qty_prometida": 100,
+      "comentario": "confirmado para 09/12"
+    }
+  ],
+  "recibido_en_worker": "2026-11-30T11:46:43.769Z"
+}
