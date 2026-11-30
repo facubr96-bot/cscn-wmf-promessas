@@ -1,0 +1,27 @@
+{
+  "supplier_code": "BNF47",
+  "supplier_name": "PROSOMA COMPONENTES TECNICOS LTDA.",
+  "semana": "2026-W49",
+  "enviado_em": "2026-11-30T11:38:16.810Z",
+  "itens": [
+    {
+      "part_number": "92308186",
+      "supplier_code": "BNF47",
+      "supplier_name": "PROSOMA COMPONENTES TECNICOS LTDA.",
+      "ship_date": "07/12/2026",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000013603-001",
+      "semana": "2026-W49",
+      "entrega_confirmada": false,
+      "data_coleta": "17/08/2026",
+      "nfe_enviada": "13603",
+      "qty_confirmada": null,
+      "data_promessa": "07/12/2026",
+      "qty_prometida": 33,
+      "comentario": "Temos apenas 33un em estoque, favor ajustar o pedido para essa quantidade. "
+    }
+  ],
+  "recibido_en_worker": "2026-11-30T11:38:16.942Z"
+}
