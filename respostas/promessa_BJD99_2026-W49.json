@@ -1,0 +1,27 @@
+{
+  "supplier_code": "BJD99",
+  "supplier_name": "INDUSTRIAS MANGOTEX LTDA",
+  "semana": "2026-W49",
+  "enviado_em": "2026-11-30T12:07:21.272Z",
+  "itens": [
+    {
+      "part_number": "48191908",
+      "supplier_code": "BJD99",
+      "supplier_name": "INDUSTRIAS MANGOTEX LTDA",
+      "ship_date": "02/12/2026",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000322620-003",
+      "semana": "2026-W49",
+      "entrega_confirmada": true,
+      "data_coleta": "23/11/2026",
+      "nfe_enviada": "322620",
+      "qty_confirmada": 50,
+      "data_promessa": "27/11/2026",
+      "qty_prometida": 100,
+      "comentario": "Promessa vencida - solicitar nova data. Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-11-30T12:07:21.390Z"
+}
