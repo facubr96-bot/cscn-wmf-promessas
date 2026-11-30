@@ -1,8 +1,8 @@
 {
   "supplier_code": "BJD99",
   "supplier_name": "INDUSTRIAS MANGOTEX LTDA",
-  "semana": "2026-W48",
-  "gerado_em": "29/11/2026 12:02",
+  "semana": "2026-W49",
+  "gerado_em": "30/11/2026 08:03",
   "itens": [
     {
       "part_number": "48191908",
@@ -19,7 +19,7 @@
       "firm_jul_wmf": 100,
       "ultima_nfe": "000322620-003",
       "ultima_nfe_origem": "3E",
-      "semana": "2026-W48",
+      "semana": "2026-W49",
       "data_promessa": "27/11/2026",
       "qty_prometida": 100,
       "comentario": "Promessa vencida - solicitar nova data. Solicitar promessa.",
