@@ -1265,8 +1265,15 @@ function renderProg() {
   const panel = document.getElementById("progPanel"); if (!panel) return;
   const { tot, qty, nLines, selPns, byType, useAll } = progCompute();
   progPnSet = progFilterTable ? selPns : null;
-  const keys = progSorted(tot.keys());
-  if (!keys.includes("PD")) keys.unshift("PD");
+  // lista continua: Past Due + do mes atual (ou do mais antigo com dados) ate o ultimo mes com programacao, mesmo com 0
+  const mk = new Set(tot.keys()); mk.delete("PD"); progSel.forEach(k => { if (k !== "PD") mk.add(k); });
+  const now = new Date(); mk.add(now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0"));
+  const sorted = [...mk].sort();
+  const keys = ["PD"];
+  if (sorted.length) {
+    let [y, m] = sorted[0].split("-").map(Number); const [ey, em] = sorted[sorted.length - 1].split("-").map(Number);
+    while (y < ey || (y === ey && m <= em)) { keys.push(y + "-" + String(m).padStart(2, "0")); if (++m > 12) { m = 1; y++; } }
+  }
   const fmt = n => Math.round(n).toLocaleString("pt-BR");
   panel.innerHTML =
     `<div class="prog-sec">Periodo (Planta ${plant.toUpperCase()})${rawLinesCache ? "" : " - carregando..."}</div>` +
