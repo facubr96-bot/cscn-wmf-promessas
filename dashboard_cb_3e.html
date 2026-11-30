@@ -360,6 +360,24 @@
   #cplColPop .cpl-pop-foot .btn { padding: 5px 12px; font-size: 12px; font-weight: 600; cursor: pointer; border-radius: var(--radius); border: 1px solid var(--gray-300); background: var(--white); }
   #cplColPop .cpl-pop-foot .btn-primary { background: var(--red); color: var(--white); border-color: var(--red); }
   #cplColPop .cpl-pop-foot .btn:disabled { opacity: .45; cursor: not-allowed; }
+
+  /* ---- Programacao CSCN por meses ---- */
+  #progPanel { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); box-shadow: var(--shadow); padding: 10px 14px; margin: 10px 0 0; }
+  #progPanel .prog-head { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+  #progPanel h2 { margin:0; font-size:12.5px; font-weight:600; color: var(--gray-900); position:relative; padding-bottom:5px; }
+  #progPanel h2::after { content:""; position:absolute; left:0; bottom:0; width:34px; height:2px; background:var(--red); }
+  #progPanel .prog-chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; align-items:center; }
+  #progPanel .prog-chip { border:1px solid var(--gray-300); background:var(--white); color:var(--gray-700); padding:5px 12px; border-radius:14px; cursor:pointer; font-size:12px; font-family:inherit; }
+  #progPanel .prog-chip:hover { border-color: var(--gray-500); }
+  #progPanel .prog-chip.on { background: var(--black); color: var(--white); border-color: var(--black); }
+  #progPanel .prog-chip.pd.on { background: var(--red); border-color: var(--red); }
+  #progPanel .prog-chip small { opacity:.75; margin-left:5px; }
+  #progPanel .prog-tot { display:flex; gap:22px; flex-wrap:wrap; align-items:baseline; }
+  #progPanel .prog-tot .n { font-size:22px; font-weight:600; color: var(--black); }
+  #progPanel .prog-tot .l { font-size:11px; color: var(--gray-500); display:block; }
+  #progPanel .prog-opts { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--gray-700); margin-top:6px; align-items:center; }
+  #progPanel .prog-opts label { cursor:pointer; display:inline-flex; gap:4px; align-items:center; }
+  #progPanel .prog-link { background:none; border:none; color:var(--red); cursor:pointer; font-size:12px; padding:0; text-decoration:underline; font-family:inherit; }
 </style>
 </head>
 <body>
@@ -481,6 +499,26 @@
             <div class="kpi-grid" id="kpiShipFc"></div>
           </div>
         </div>
+      </div>
+    </div>
+
+
+    <div id="progPanel">
+      <div class="prog-head">
+        <h2>Programacao CSCN por mes</h2>
+        <span id="progScope" style="font-size:11px;color:var(--gray-500);"></span>
+      </div>
+      <div class="prog-chips" id="progChips"></div>
+      <div class="prog-tot" id="progTot"></div>
+      <div class="prog-opts">
+        <span>Tipos:</span>
+        <label><input type="checkbox" data-ptype="Firm" checked> Firm</label>
+        <label><input type="checkbox" data-ptype="Planning" checked> Planning</label>
+        <label><input type="checkbox" data-ptype="Fab Auth" checked> Fab Auth</label>
+        <span style="margin-left:8px;"></span>
+        <label title="Mostra na tabela so os PN que tem programacao nos periodos marcados"><input type="checkbox" id="progFilterTable"> Filtrar a tabela por estes PN</label>
+        <button class="prog-link" id="progClear" type="button">Limpar</button>
+        <button class="prog-link" id="progAll" type="button">Marcar todos</button>
       </div>
     </div>
 
@@ -1197,6 +1235,83 @@ function renderReleaseInfo() {
   document.getElementById("releaseInfo").textContent = raw ? `Release ${plant.toUpperCase()}: ${fmtReleaseYYYYMMDD(raw)}` : "";
 }
 
+
+// ---------- Programacao CSCN por mes (Past Due + meses) ----------
+const progSel = new Set();            // "PD" ou "YYYY-MM"
+const progTypes = new Set(["Firm","Planning","Fab Auth"]);
+let progFilterTable = false;
+let progPnSet = null;                  // Set de PN com programacao nos periodos marcados (null = sem filtro)
+let progQtyByPn = new Map();
+function progLines() {
+  const wanted = plant === "cb" ? "CB" : "3E";
+  return (rawLinesCache || []).filter(r => r.plant_code === wanted && itemPlanta(r) === plantaDest && Number(r.quantity_due) > 0);
+}
+function progBucket(r) {
+  if (r.quantity_type === "Past Due") return "PD";
+  if (!progTypes.has(r.quantity_type)) return null;
+  const nd = normalizeDateFlexible(r.ship_date); const d = nd ? parseDateBR(nd) : null;
+  if (!d) return null;
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+}
+function progLabel(k) {
+  if (k === "PD") return "Past Due";
+  const [y, m] = k.split("-"); return MONTHS_ABBR_PT[+m - 1] + "/" + y.slice(2);
+}
+function progCompute() {
+  const lines = progLines();
+  const tot = new Map(); // bucket -> {qty, pns:Set}
+  lines.forEach(r => {
+    const b = progBucket(r); if (!b) return;
+    if (!tot.has(b)) tot.set(b, { qty: 0, pns: new Set() });
+    const o = tot.get(b); o.qty += Number(r.quantity_due) || 0; o.pns.add(r.part_number);
+  });
+  const sel = new Map(); const selPns = new Set(); let qty = 0, nLines = 0;
+  progQtyByPn = new Map();
+  const byType = {};
+  lines.forEach(r => {
+    const b = progBucket(r); if (!b || !progSel.has(b)) return;
+    const q = Number(r.quantity_due) || 0;
+    qty += q; nLines++; selPns.add(r.part_number);
+    progQtyByPn.set(r.part_number, (progQtyByPn.get(r.part_number) || 0) + q);
+    byType[r.quantity_type] = (byType[r.quantity_type] || 0) + q;
+  });
+  return { tot, qty, nLines, selPns, byType };
+}
+function renderProg() {
+  const panel = document.getElementById("progPanel"); if (!panel) return;
+  const { tot, qty, nLines, selPns, byType } = progCompute();
+  progPnSet = progFilterTable && progSel.size ? selPns : null;
+  document.getElementById("progScope").textContent = `Planta ${plant.toUpperCase()} · destino ${plantaNome(plantaDest)}` + (rawLinesCache ? "" : " · carregando linhas...");
+  const keys = [...tot.keys()].sort((a, b) => a === "PD" ? -1 : b === "PD" ? 1 : a.localeCompare(b));
+  if (!keys.includes("PD")) keys.unshift("PD");
+  const fmt = n => Math.round(n).toLocaleString("pt-BR");
+  document.getElementById("progChips").innerHTML = keys.map(k => {
+    const o = tot.get(k) || { qty: 0, pns: new Set() };
+    return `<button type="button" class="prog-chip ${k === "PD" ? "pd" : ""} ${progSel.has(k) ? "on" : ""}" data-pk="${k}">${progLabel(k)}<small>${fmt(o.qty)}</small></button>`;
+  }).join("");
+  document.getElementById("progTot").innerHTML = progSel.size ? `
+    <div><span class="n">${fmt(qty)}</span><span class="l">pecas programadas</span></div>
+    <div><span class="n">${fmt(selPns.size)}</span><span class="l">PN distintos</span></div>
+    <div><span class="n">${fmt(nLines)}</span><span class="l">linhas CSCN</span></div>
+    <div style="font-size:11.5px;color:var(--gray-700);">${[...progSel].sort((a, b) => a === "PD" ? -1 : b === "PD" ? 1 : a.localeCompare(b)).map(progLabel).join(" + ")}
+      <span style="display:block;color:var(--gray-500);">${Object.entries(byType).map(([t, v]) => t + ": " + fmt(v)).join(" · ")}</span></div>`
+    : `<span style="color:var(--gray-500);font-size:12px;">Marque Past Due e/ou os meses para ver o total de pecas programadas no CSCN.</span>`;
+  panel.querySelectorAll(".prog-chip").forEach(b => b.onclick = () => {
+    const k = b.dataset.pk; progSel.has(k) ? progSel.delete(k) : progSel.add(k); progRefresh();
+  });
+}
+function progRefresh() { renderProg(); if (progFilterTable) renderTable(); }
+document.addEventListener("DOMContentLoaded", () => {});
+(function progInit() {
+  const p = document.getElementById("progPanel"); if (!p) return;
+  p.querySelectorAll("[data-ptype]").forEach(cb => cb.onchange = () => {
+    cb.checked ? progTypes.add(cb.dataset.ptype) : progTypes.delete(cb.dataset.ptype); progRefresh();
+  });
+  document.getElementById("progFilterTable").onchange = e => { progFilterTable = e.target.checked; progRefresh(); renderTable(); };
+  document.getElementById("progClear").onclick = () => { progSel.clear(); progRefresh(); };
+  document.getElementById("progAll").onclick = () => { const { tot } = progCompute(); [...tot.keys()].forEach(k => progSel.add(k)); progSel.add("PD"); progRefresh(); };
+})();
+
 // ---------- Render KPIs ----------
 function renderKpis() {
   renderReleaseInfo();
@@ -1235,6 +1350,7 @@ function renderKpis() {
   if (showDelivery) renderKpiGrid("kpiDashDelivery", deliveryDefs, dashBase);
   renderMotivosCharts(motivoDefs, dashBase);
   renderDashPastDueTable(dashBase);
+  renderProg();
 }
 // Status P44 so existe para 3E (OTM). O valor "Sem status" representa status_p44 vazio.
 // Multi-selecao: um Set com os valores marcados (vazio = "todos", sem filtrar).
@@ -1681,6 +1797,7 @@ function filteredItems(exclCol) {
   if (supQ) items = items.filter(i => (i.supplier_name || "").toLowerCase().includes(supQ) || (i.supplier_code || "").toLowerCase().includes(supQ));
   if (plannerQ) items = items.filter(i => getPlanejador(i) === plannerQ);
   items = statusP44Filter(items);
+  if (progPnSet) items = items.filter(i => progPnSet.has(i.pn));
   items = colfPass("main", items, exclCol);
   if (sortCol) {
     items = [...items].sort((a, b) => {
