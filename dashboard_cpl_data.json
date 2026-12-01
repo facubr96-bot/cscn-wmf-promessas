@@ -1,5 +1,5 @@
 {
-  "generated_at": "01/12/2026 10:21",
+  "generated_at": "01/12/2026 10:41",
   "today": "01/12/2026",
   "total": 461,
   "items": [
@@ -8162,7 +8162,7 @@
       "pn": "91766577",
       "supplier_code": "FLR29",
       "supplier_name": "DANFOSS DO BRASIL INDUSTRIA E COMER",
-      "stock_wmf": null,
+      "stock_wmf": 75.0,
       "qty_transito": null,
       "qty_min": 14.0,
       "criticidad": "Hiper Critico",
