@@ -1,5 +1,5 @@
 {
-  "generated_at": "01/12/2026 14:21",
+  "generated_at": "01/12/2026 14:41",
   "today": "01/12/2026",
   "total": 461,
   "items": [
@@ -8042,7 +8042,7 @@
       "criticidad": "Normal",
       "reason": "Resourcing",
       "run_out_date": "09/04/2027",
-      "wmf_promise": "",
+      "wmf_promise": "30/11/2026",
       "created": "30/10/2026",
       "estado": "Aberto",
       "planner": "Vivian Strelow",
@@ -8204,7 +8204,7 @@
       "criticidad": "Critico",
       "reason": "Past Due",
       "run_out_date": "30/11/2026",
-      "wmf_promise": "",
+      "wmf_promise": "30/11/2026",
       "created": "13/11/2026",
       "estado": "Aberto",
       "planner": "Vivian Strelow",
