@@ -1,27 +1,21 @@
 {
   "supplier_code": "BQH60",
-  "supplier_name": "SDS INDUSTRIA E COMERCIO LTDA EPP",
   "semana": "2026-W49",
-  "enviado_em": "2026-12-01T13:00:36.859Z",
   "itens": [
     {
       "part_number": "84558056",
-      "supplier_code": "BQH60",
-      "supplier_name": "SDS INDUSTRIA E COMERCIO LTDA EPP",
-      "ship_date": "16/12/2026",
-      "past_due_wmf": false,
-      "firm_jun_wmf": true,
-      "firm_jul_wmf": false,
-      "ultima_nfe": "000069932-002",
-      "semana": "2026-W49",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 8,
       "entrega_confirmada": false,
       "data_coleta": "",
       "nfe_enviada": "",
       "qty_confirmada": null,
-      "data_promessa": "02/12/2026",
-      "qty_prometida": 8,
-      "comentario": "Solicitar promessa."
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Fornecedor novo",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
     }
   ],
-  "recibido_en_worker": "2026-12-01T13:00:38.431Z"
+  "recibido_en_worker": "2026-12-01T13:20:59.938Z"
 }
