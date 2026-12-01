@@ -11,11 +11,11 @@
       "nfe_enviada": "",
       "qty_confirmada": null,
       "previsao_saida_wmfbr": "",
-      "motivo_atraso": "",
-      "escalation_level": "NONE",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
       "data_real_completed": "01/01/2026",
       "comentario": ""
     }
   ],
-  "recibido_en_worker": "2026-12-01T14:29:58.721Z"
+  "recibido_en_worker": "2026-12-01T14:31:47.440Z"
 }
