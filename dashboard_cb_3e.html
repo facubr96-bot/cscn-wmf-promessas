@@ -1228,6 +1228,17 @@ function progLines() {
   return (rawLinesCache || []).filter(r => r.plant_code === wanted && itemPlanta(r) === plantaDest && Number(r.quantity_due) > 0
     && (!progBasePns || progBasePns.has(r.part_number)));
 }
+function progUpdateSet() {
+  // PN com programacao nos periodos marcados (so planta + tipos; os demais filtros nao entram aqui)
+  if (!progSel.size) { progPnSet = null; return; }
+  const set = new Set();
+  const wanted = plant === "cb" ? "CB" : "3E";
+  (rawLinesCache || []).forEach(r => {
+    if (r.plant_code !== wanted || itemPlanta(r) !== plantaDest || !(Number(r.quantity_due) > 0)) return;
+    const b = progBucket(r); if (b && progSel.has(b)) set.add(r.part_number);
+  });
+  progPnSet = set;
+}
 function progBucket(r) {
   if (r.quantity_type === "Past Due") return "PD";
   if (!progTypes.has(r.quantity_type)) return null;
@@ -1264,10 +1275,10 @@ function progSorted(arr) { return [...arr].sort((a, b) => a === "PD" ? -1 : b ==
 function renderProg() {
   const panel = document.getElementById("progPanel"); if (!panel) return;
   const { tot, qty, nLines, selPns, byType, useAll } = progCompute();
-  progPnSet = progFilterTable ? selPns : null;
-  // lista continua: Past Due + do mes atual (ou do mais antigo com dados) ate o ultimo mes com programacao, mesmo com 0
+  // lista continua: Past Due + do mes anterior ao atual (ou do mais antigo com dados) ate o ultimo mes com programacao, mesmo com 0
   const mk = new Set(tot.keys()); mk.delete("PD"); progSel.forEach(k => { if (k !== "PD") mk.add(k); });
-  const now = new Date(); mk.add(now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0"));
+  const now = new Date(); const pm = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+  mk.add(pm.getFullYear() + "-" + String(pm.getMonth() + 1).padStart(2, "0")); mk.add(now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0"));
   const sorted = [...mk].sort();
   const keys = ["PD"];
   if (sorted.length) {
@@ -1280,11 +1291,10 @@ function renderProg() {
     keys.map(k => `<label class="prog-row"><input type="checkbox" data-pk="${k}" ${progSel.has(k) ? "checked" : ""}> ${progLabel(k)}<span class="q">${fmt((tot.get(k) || { qty: 0 }).qty)}</span></label>`).join("") +
     `<div class="prog-sec">Tipos</div>` +
     ["Firm", "Planning", "Fab Auth"].map(t => `<label class="prog-row"><input type="checkbox" data-ptype="${t}" ${progTypes.has(t) ? "checked" : ""}> ${t}</label>`).join("") +
-    `<div class="prog-sec">Tabela</div><label class="prog-row"><input type="checkbox" id="progFilterTable" ${progFilterTable ? "checked" : ""}> Mostrar so PN com programacao</label>` +
+    `<div class="prog-sec" style="text-transform:none;">Os periodos marcados filtram todos os cards, graficos e tabelas.</div>` +
     `<div class="prog-foot"><button class="prog-link" id="progAll" type="button">Marcar todos</button><button class="prog-link" id="progClear" type="button">Limpar</button></div>`;
   panel.querySelectorAll("[data-pk]").forEach(cb => cb.onchange = () => { cb.checked ? progSel.add(cb.dataset.pk) : progSel.delete(cb.dataset.pk); progRefresh(); });
   panel.querySelectorAll("[data-ptype]").forEach(cb => cb.onchange = () => { cb.checked ? progTypes.add(cb.dataset.ptype) : progTypes.delete(cb.dataset.ptype); progRefresh(); });
-  document.getElementById("progFilterTable").onchange = e => { progFilterTable = e.target.checked; renderTable(); };
   document.getElementById("progClear").onclick = () => { progSel.clear(); progRefresh(); };
   document.getElementById("progAll").onclick = () => { keys.forEach(k => progSel.add(k)); progRefresh(); };
 
@@ -1293,10 +1303,10 @@ function renderProg() {
   if (grid) {
     const old = document.getElementById("progCard"); if (old) old.remove();
     const c = document.createElement("button");
-    c.id = "progCard"; c.className = "kpi-card tone-green" + (progFilterTable ? " active" : "");
+    c.id = "progCard"; c.className = "kpi-card tone-green" + (progSel.size ? " active" : "");
     c.innerHTML = `<div class="kpi-value">${fmt(selPns.size)}</div><div class="kpi-label">Itens c/ programa</div><div style="font-size:10.5px;color:var(--gray-500);margin-top:2px;">${fmt(qty)} pecas</div>`;
-    c.title = (useAll ? "Todos os periodos (Past Due + meses)" : progSorted(progSel).map(progLabel).join(" + ")) + " | " + Object.entries(byType).map(([t, v]) => t + ": " + fmt(v)).join(" · ") + " | " + fmt(nLines) + " linhas | respeita todos os filtros ativos | clique para filtrar a tabela";
-    c.onclick = () => { progFilterTable = !progFilterTable; renderTable(); };
+    c.title = (useAll ? "Todos os periodos (Past Due + meses)" : progSorted(progSel).map(progLabel).join(" + ")) + " | " + Object.entries(byType).map(([t, v]) => t + ": " + fmt(v)).join(" · ") + " | " + fmt(nLines) + " linhas | respeita todos os filtros ativos | clique para escolher os periodos";
+    c.onclick = e => { e.stopPropagation(); const pn = document.getElementById("progPanel"); pn.style.display = "block"; };
     const sc = [...grid.querySelectorAll(".kpi-card")].find(k => (k.querySelector(".kpi-label") || {}).textContent === "s/ Cobertura");
     if (sc) sc.insertAdjacentElement("afterend", c); else grid.appendChild(c);
   }
@@ -1309,7 +1319,7 @@ function renderProg() {
     sum.innerHTML = `<b>${fmt(qty)}</b> pecas · <b>${fmt(selPns.size)}</b> PN <span style="color:var(--gray-500);">(${progSorted(progSel).map(progLabel).join(" + ")})</span>`;
   } else sum.style.display = "none";
 }
-function progRefresh() { if (progFilterTable) renderTable(); else renderProg(); }
+function progRefresh() { progUpdateSet(); renderKpis(); renderTable(); }
 (function progInit() {
   const btn = document.getElementById("progBtn"), panel = document.getElementById("progPanel");
   btn.onclick = e => { e.stopPropagation(); panel.style.display = panel.style.display === "block" ? "none" : "block"; };
@@ -1319,6 +1329,7 @@ function progRefresh() { if (progFilterTable) renderTable(); else renderProg(); 
 
 // ---------- Render KPIs ----------
 function renderKpis() {
+  progUpdateSet();
   renderReleaseInfo();
   document.getElementById("filterPlanejador").style.display = plant === "3e" ? "" : "none";
   document.getElementById("statusP44Dropdown").style.display = plant === "3e" ? "" : "none";
@@ -1401,6 +1412,7 @@ function searchBaseItems() {
   if (supQ) items = items.filter(i => (i.supplier_name || "").toLowerCase().includes(supQ) || (i.supplier_code || "").toLowerCase().includes(supQ));
   if (plannerQ) items = items.filter(i => getPlanejador(i) === plannerQ);
   items = statusP44Filter(items);
+  if (progPnSet && !progIgnore) items = items.filter(i => progPnSet.has(i.pn));
   return items;
 }
 function motivosBaseItems() {
@@ -1409,6 +1421,7 @@ function motivosBaseItems() {
   let items = allItems;
   if (pnQ) items = items.filter(i => (i.pn || "").toLowerCase().includes(pnQ));
   if (supQ) items = items.filter(i => (i.supplier_name || "").toLowerCase().includes(supQ) || (i.supplier_code || "").toLowerCase().includes(supQ));
+  if (progPnSet && !progIgnore) items = items.filter(i => progPnSet.has(i.pn));
   return items;
 }
 // Alcance do painel de Motivos/Escalation na aba Dashboard: por padrao mostra
@@ -1819,6 +1832,7 @@ function updateSelectedCount() {
   document.getElementById("selectedCount").textContent = selectedPns.size ? `${selectedPns.size} selecionado(s)` : "";
 }
 function renderTable() {
+  progUpdateSet();
   renderProg();
   const cols = getColumns(); // todas as colunas do grupo aberto; as ocultas saem por CSS (applyHiddenColsCss)
   const head = document.getElementById("tableHead");
