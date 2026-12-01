@@ -1,0 +1,38 @@
+{
+  "recibido_en_worker": "2026-12-01T14:57:23.214Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W49",
+  "total": 2,
+  "itens": [
+    {
+      "supplier_code": "BMS12",
+      "part_number": "47486738",
+      "data_promessa": "16/12/2026",
+      "qty_prometida": 40,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "DQZ06",
+      "part_number": "84299758",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "NONE",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
