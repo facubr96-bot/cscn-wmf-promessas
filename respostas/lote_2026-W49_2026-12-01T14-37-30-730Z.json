@@ -1,0 +1,83 @@
+{
+  "recibido_en_worker": "2026-12-01T14:37:30.730Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W49",
+  "total": 5,
+  "itens": [
+    {
+      "supplier_code": "BKM21",
+      "part_number": "51563283",
+      "data_promessa": "01/12/2026",
+      "qty_prometida": 300,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BKM21",
+      "part_number": "552991",
+      "data_promessa": "01/12/2026",
+      "qty_prometida": 100,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BKM21",
+      "part_number": "83910078",
+      "data_promessa": "01/12/2026",
+      "qty_prometida": 50,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BKM21",
+      "part_number": "84032994",
+      "data_promessa": "01/12/2026",
+      "qty_prometida": 28,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BKM21",
+      "part_number": "84356109",
+      "data_promessa": "01/12/2026",
+      "qty_prometida": 20,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
