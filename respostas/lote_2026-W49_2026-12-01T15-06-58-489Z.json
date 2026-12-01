@@ -1,0 +1,38 @@
+{
+  "recibido_en_worker": "2026-12-01T15:06:58.489Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W49",
+  "total": 2,
+  "itens": [
+    {
+      "supplier_code": "BPW72",
+      "part_number": "47846438",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "31/08/2026",
+      "nfe_enviada": "60242",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "18/09/2026",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BRG98",
+      "part_number": "91759298",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "24/08/2026",
+      "nfe_enviada": "443309",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
