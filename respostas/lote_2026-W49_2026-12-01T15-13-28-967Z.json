@@ -1,0 +1,68 @@
+{
+  "recibido_en_worker": "2026-12-01T15:13:28.967Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W49",
+  "total": 4,
+  "itens": [
+    {
+      "supplier_code": "FMV69",
+      "part_number": "90412504",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 10,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Problema de transporte",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FMV69",
+      "part_number": "90433430",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 10,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Fornecedor novo",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FMV69",
+      "part_number": "90439835",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 50,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Fornecedor novo",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FMV69",
+      "part_number": "91858632",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 50,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Problema de transporte",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
