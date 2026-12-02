@@ -1,5 +1,5 @@
 {
-  "generated_at": "02/12/2026 16:23",
+  "generated_at": "02/12/2026 16:44",
   "today": "02/12/2026",
   "total_pn": 1923,
   "erp_release_cb": "20261125",
@@ -46746,7 +46746,7 @@
       "ultima_nfe_emitida_fecha": "02/10/2026",
       "ultima_nfe_emitida_qty": 300.0,
       "ultima_nfe_emitida_unidad": "PC",
-      "planejador": "Vivian Strelow"
+      "planejador": "Titon Facundo"
     },
     {
       "planta": "B1CB",
@@ -55561,7 +55561,7 @@
       "ultima_nfe_emitida_fecha": "30/10/2026",
       "ultima_nfe_emitida_qty": 700.0,
       "ultima_nfe_emitida_unidad": "PC",
-      "planejador": "Sin asignar"
+      "planejador": "Vivian Strelow"
     },
     {
       "planta": "B1CB",
