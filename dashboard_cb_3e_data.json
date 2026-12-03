@@ -1,5 +1,5 @@
 {
-  "generated_at": "02/12/2026 20:43",
+  "generated_at": "02/12/2026 21:03",
   "today": "02/12/2026",
   "total_pn": 1923,
   "erp_release_cb": "20261125",
@@ -22532,8 +22532,7 @@
         "205684",
         "202951",
         "202461",
-        "132069",
-        "132070"
+        "132069"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -35660,8 +35659,7 @@
         "64976",
         "64368",
         "63382",
-        "63207",
-        "62920"
+        "63207"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -35902,8 +35900,7 @@
         "22504",
         "22405",
         "22222",
-        "21973",
-        "21822"
+        "21973"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -36274,8 +36271,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "285932",
-        "284865",
-        "268242"
+        "284865"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -45240,8 +45236,7 @@
         "65471",
         "65235",
         "64372",
-        "64081",
-        "62920"
+        "64081"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -46677,9 +46672,7 @@
         "218468",
         "216771",
         "216609",
-        "216134",
-        "211269",
-        "211207"
+        "216134"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -109792,8 +109785,7 @@
       "ultima_nfe_3e": "000063207-000",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "63207",
-        "62920"
+        "63207"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
