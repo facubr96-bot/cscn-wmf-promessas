@@ -941,11 +941,19 @@ let futureShipLinesLookup = new Map(); // key: idem -> [{ d: Date, qty: Number }
 function buildNextShipDateLookup() {
   nextShipDateLookup = new Map();
   futureShipLinesLookup = new Map();
+  shipNowLookup = new Map();
   const today = todayNoTime();
+  const wkEnd = endOfWeekDate();
   (rawLinesCache || []).forEach(r => {
     if (itemPlanta(r) !== plantaDest) return;
     const normalized = normalizeDateFlexible(r.ship_date);
     const d = normalized ? parseDateBR(normalized) : null;
+    // Demanda que "tem que sair": Past Due + linhas vencidas ou da semana atual (ate domingo)
+    const qNow = Number(r.quantity_due) || 0;
+    if (qNow > 0 && (r.quantity_type === "Past Due" || (d && d <= wkEnd))) {
+      const kNow = `${r.plant_code}|${r.part_number}`;
+      shipNowLookup.set(kNow, (shipNowLookup.get(kNow) || 0) + qNow);
+    }
     if (!d || d < today) return; // so datas futuras (ainda nao vencidas)
     const key = `${r.plant_code}|${r.part_number}`;
     const prev = nextShipDateLookup.get(key);
@@ -954,6 +962,17 @@ function buildNextShipDateLookup() {
     if (!futureShipLinesLookup.has(key)) futureShipLinesLookup.set(key, []);
     futureShipLinesLookup.get(key).push({ d, qty });
   });
+  (allItemsAll || []).forEach(i => { i.embarcar_semana = embarcarSemanaQty(i); });
+}
+// ---- Embarcar esta semana (CB): stock SAP disponivel para cumprir o que vence ate o fim da semana ----
+let shipNowLookup = new Map(); // "CB|PN" -> qty Past Due + linhas vencidas/da semana atual
+function endOfWeekDate() {
+  const t = todayNoTime(), dow = t.getDay(); // domingo = fim da semana
+  return new Date(t.getFullYear(), t.getMonth(), t.getDate() + (dow === 0 ? 0 : 7 - dow));
+}
+function embarcarSemanaQty(item) {
+  const due = shipNowLookup.get("CB|" + item.pn) || 0;
+  return Math.max(0, Math.min(item.stock_b1cb || 0, due - (item.qty_transito || 0)));
 }
 function nextShipDateFor(item) {
   const plantCode = plant === "cb" ? "CB" : "3E";
@@ -1168,6 +1187,8 @@ function getShipKpiDefs() {
   ];
   if (plant === "cb") {
     top.push(
+      { key: "ship_embarcar_semana", label: "Embarcar esta semana (c/ stock)", tone: "red", test: i => embarcarSemanaQty(i) > 0, sum: i => embarcarSemanaQty(i),
+        tip: "PN com stock SAP que precisa sair ate " + endOfWeekDate().toLocaleDateString("pt-BR") + " (Past Due + Ship Date vencido ou da semana atual), descontando o que ja esta em transito. Pecas = menor valor entre stock e necessidade." },
       { key: "ship_transito_full", label: "c/ Transito", tone: "green", test: i => transitoCbBucket(i) === "full" },
       { key: "ship_transito_partial", label: "c/ Transito Parcial", tone: "amber", test: i => transitoCbBucket(i) === "partial" },
     );
@@ -1457,7 +1478,8 @@ function renderKpiGrid(elId, defs, baseItemsOverride) {
     const count = base.filter(def.test).length;
     const card = document.createElement("button");
     card.className = `kpi-card tone-${def.tone}` + (activeFilters.has(def.key) ? " active" : "");
-    card.innerHTML = `<div class="kpi-value">${count}</div><div class="kpi-label">${def.label}</div>`;
+    const sumTxt = def.sum ? `<div style="font-size:10.5px;color:var(--gray-500);margin-top:2px;">${Math.round(base.filter(def.test).reduce((a, i) => a + def.sum(i), 0)).toLocaleString("pt-BR")} pecas</div>` : "";
+    card.innerHTML = `<div class="kpi-value">${count}</div><div class="kpi-label">${def.label}</div>${sumTxt}`;
     if (def.tip) card.title = def.tip;
     if (def.noFilter) { card.style.cursor = "default"; return el.appendChild(card); }
     card.onclick = () => toggleKpiFilter(def.key, def.label, def.test);
@@ -1682,6 +1704,7 @@ function getColumns(forceOtm) {
     { key: "wmf_qty_past_due", label: "WMF Past Due" },
     { key: "cum_rec_cb", label: "Cum Rec CB" },
     { key: "past_due_balance_cb", label: "Past Due Balance" },
+    { key: "embarcar_semana", label: "A embarcar (semana)" },
     { key: "balance_cb", label: "Balance" },
     { key: "ultima_nfe_cb", label: "Last Packing List CB" },
     { key: "nfe_stock_ws", label: "NFe Estoque" },
@@ -1994,6 +2017,10 @@ function renderCell(item, key) {
         <option value="L2" ${v === "L2" ? "selected" : ""}>L2 (manual)</option>
       `;
       return `<td>${badge} <select class="cell-select" onchange="markDirty('${item.pn}','escalation_level',this.value)">${selOpts}</select></td>`;
+    }
+    case "embarcar_semana": {
+      const q = embarcarSemanaQty(item);
+      return `<td style="font-weight:600;color:${q > 0 ? 'var(--red)' : 'inherit'}">${q > 0 ? q : ""}</td>`;
     }
     case "past_due_balance_cb": {
       const bal = (item.cor_qty_past_due || 0) - (item.qty_transito || 0) - (item.stock_b1cb || 0);
@@ -2407,6 +2434,7 @@ function exportValue(item, key) {
     case "entrega_confirmada": return item.entrega_confirmada ? "Sim" : "Nao";
     case "status_p44": return item.status_p44 || "-";
     case "ultima_nfe_3e": return String(item.ultima_nfe_3e || "").split("-")[0].replace(/^0+(?=\d)/, "");
+    case "embarcar_semana": return embarcarSemanaQty(item) || "";
     case "past_due_balance_cb": return (item.cor_qty_past_due || 0) - (item.qty_transito || 0) - (item.stock_b1cb || 0);
     case "balance_cb": return (item.cor_qty_past_due || 0) + (item.cor_qty_firm_current_month || 0) + (item.cor_qty_firm_next_month || 0) - (item.qty_transito || 0) - (item.stock_b1cb || 0);
     case "qty_nfe_stock": return item.qty_nfe_stock ?? item.stock_ws ?? "";
