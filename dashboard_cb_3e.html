@@ -1215,7 +1215,9 @@ function getShipKpiDefs() {
   } else {
     fc.push(
       { key: "ship_nfe_pendente", group: "fc", label: "c/ NFe sem recebimento", tone: "amber", test: i => { const s = nfeMatchStatus(i); return s === "mismatch" || s === "pending"; } },
-      { key: "ship_nfe_em_dia", group: "fc", label: "Sem NFe Nova (ja recebido)", tone: "red", test: i => nfeMatchStatus(i) === "match" },
+      { key: "ship_nfe_em_dia", group: "fc", label: "Sem NFe Nova (ja recebido / sem NFe)", tone: "red",
+        tip: "Complemento de \"c/ NFe sem recebimento\": PN sem NFe nova pendente = ultima NFe ja recebida OU nenhuma NFe emitida. Os dois cards somam o total filtrado.",
+        test: i => { const s = nfeMatchStatus(i); return !(s === "mismatch" || s === "pending"); } },
       { key: "ship_pn_novo", group: "fc", label: "PN Novo", tone: "gray", test: i => !i.fornecedor_novo && !String(i.ultima_nfe_3e || "").trim() && !String(i.ultima_nfe_emitida_num || "").trim() && (i.cum_rec_3e || 0) === 0 },
       { key: "ship_fornecedor_novo", group: "fc", label: "Fornecedor Novo", tone: "gray", test: i => !!i.fornecedor_novo },
     );
