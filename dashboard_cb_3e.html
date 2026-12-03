@@ -488,7 +488,7 @@
           <div class="kpi-grid" id="kpiShipTop" style="margin-bottom:12px;"></div>
           <div class="kpi-grid" id="kpiShipBottom"></div>
           <div id="kpiShipFcWrap" style="display:none;margin-top:14px;">
-            <h2>Status FC</h2>
+            <h2 id="kpiShipFcTitle">Status FC</h2>
             <div class="kpi-grid" id="kpiShipFc"></div>
           </div>
         </div>
@@ -962,7 +962,7 @@ function buildNextShipDateLookup() {
     if (!futureShipLinesLookup.has(key)) futureShipLinesLookup.set(key, []);
     futureShipLinesLookup.get(key).push({ d, qty });
   });
-  (allItemsAll || []).forEach(i => { i.embarcar_semana = embarcarSemanaQty(i); });
+  (allItemsAll || []).forEach(i => { i.embarcar_semana = embarcarSemanaQty(i, "CB"); });
 }
 // ---- Embarcar esta semana (CB): stock SAP disponivel para cumprir o que vence ate o fim da semana ----
 let shipNowLookup = new Map(); // "CB|PN" -> qty Past Due + linhas vencidas/da semana atual
@@ -970,10 +970,14 @@ function endOfWeekDate() {
   const t = todayNoTime(), dow = t.getDay(); // domingo = fim da semana
   return new Date(t.getFullYear(), t.getMonth(), t.getDate() + (dow === 0 ? 0 : 7 - dow));
 }
-function embarcarSemanaQty(item) {
-  const due = shipNowLookup.get("CB|" + item.pn) || 0;
-  return Math.max(0, Math.min(item.stock_b1cb || 0, due - (item.qty_transito || 0)));
+function curPc() { return plant === "cb" ? "CB" : "3E"; }
+// Necessidade da semana (Past Due + vencido + semana atual). CB: desconta o que ja esta em transito.
+function semanaNeed(item, pc) {
+  const due = shipNowLookup.get((pc || curPc()) + "|" + item.pn) || 0;
+  return (pc || curPc()) === "CB" ? due - (item.qty_transito || 0) : due;
 }
+function embarcarSemanaQty(item, pc) { return Math.max(0, Math.min(item.stock_b1cb || 0, semanaNeed(item, pc))); }   // coberto por stock SAP
+function semanaSemStockQty(item, pc) { return Math.max(0, semanaNeed(item, pc) - (item.stock_b1cb || 0)); }          // vai impactar: sem stock
 function nextShipDateFor(item) {
   const plantCode = plant === "cb" ? "CB" : "3E";
   return nextShipDateLookup.get(`${plantCode}|${item.pn}`) || null;
@@ -1187,8 +1191,6 @@ function getShipKpiDefs() {
   ];
   if (plant === "cb") {
     top.push(
-      { key: "ship_embarcar_semana", label: "Embarcar esta semana (c/ stock)", tone: "red", test: i => embarcarSemanaQty(i) > 0, sum: i => embarcarSemanaQty(i),
-        tip: "PN com stock SAP que precisa sair ate " + endOfWeekDate().toLocaleDateString("pt-BR") + " (Past Due + Ship Date vencido ou da semana atual), descontando o que ja esta em transito. Pecas = menor valor entre stock e necessidade." },
       { key: "ship_transito_full", label: "c/ Transito", tone: "green", test: i => transitoCbBucket(i) === "full" },
       { key: "ship_transito_partial", label: "c/ Transito Parcial", tone: "amber", test: i => transitoCbBucket(i) === "partial" },
     );
@@ -1218,6 +1220,17 @@ function getShipKpiDefs() {
       { key: "ship_fornecedor_novo", group: "fc", label: "Fornecedor Novo", tone: "gray", test: i => !!i.fornecedor_novo },
     );
   }
+  // Controle da semana (nosso): o que tem que sair ate o fim da semana para nao impactar o delivery performance
+  const wk = endOfWeekDate().toLocaleDateString("pt-BR");
+  const cb = plant === "cb";
+  fc.push(
+    { key: "ctl_sem_stock_ok", label: cb ? "Embarcar esta semana (c/ stock)" : "Vence na semana (c/ stock)", tone: "green",
+      test: i => embarcarSemanaQty(i) > 0, sum: i => embarcarSemanaQty(i),
+      tip: "PN com stock SAP e Past Due / Ship Date vencido ou ate " + wk + (cb ? " (desconta o que ja esta em transito)" : "") + ". Pecas = menor valor entre stock e necessidade." },
+    { key: "ctl_sem_sem_stock", label: "Vai impactar (s/ stock)", tone: "red",
+      test: i => semanaSemStockQty(i) > 0, sum: i => semanaSemStockQty(i),
+      tip: "PN com Past Due / Ship Date vencido ou ate " + wk + " que o stock SAP" + (cb ? " e o transito nao cobrem" : " nao cobre") + ". Pecas = quanto falta." },
+  );
   return { top, bottom, fc };
 }
 
@@ -1367,6 +1380,7 @@ function renderKpis() {
   renderKpiGrid("kpiShipTop", shipTop);
   renderKpiGrid("kpiShipBottom", shipBottom);
   document.getElementById("kpiShipFcWrap").style.display = shipFc.length ? "" : "none";
+  document.getElementById("kpiShipFcTitle").textContent = plant === "cb" ? "Controle da semana (embarque)" : "Status FC";
   renderKpiGrid("kpiShipFc", shipFc);
   document.getElementById("kpiShipTitle").textContent = plant === "cb" ? "COR → WMF / Ship Date" : "WMF → Proveedor / Ship Date";
   let dashBase = motivosScopeItems(motivosBaseItems());
@@ -2019,7 +2033,7 @@ function renderCell(item, key) {
       return `<td>${badge} <select class="cell-select" onchange="markDirty('${item.pn}','escalation_level',this.value)">${selOpts}</select></td>`;
     }
     case "embarcar_semana": {
-      const q = embarcarSemanaQty(item);
+      const q = embarcarSemanaQty(item, "CB");
       return `<td style="font-weight:600;color:${q > 0 ? 'var(--red)' : 'inherit'}">${q > 0 ? q : ""}</td>`;
     }
     case "past_due_balance_cb": {
@@ -2434,7 +2448,7 @@ function exportValue(item, key) {
     case "entrega_confirmada": return item.entrega_confirmada ? "Sim" : "Nao";
     case "status_p44": return item.status_p44 || "-";
     case "ultima_nfe_3e": return String(item.ultima_nfe_3e || "").split("-")[0].replace(/^0+(?=\d)/, "");
-    case "embarcar_semana": return embarcarSemanaQty(item) || "";
+    case "embarcar_semana": return embarcarSemanaQty(item, "CB") || "";
     case "past_due_balance_cb": return (item.cor_qty_past_due || 0) - (item.qty_transito || 0) - (item.stock_b1cb || 0);
     case "balance_cb": return (item.cor_qty_past_due || 0) + (item.cor_qty_firm_current_month || 0) + (item.cor_qty_firm_next_month || 0) - (item.qty_transito || 0) - (item.stock_b1cb || 0);
     case "qty_nfe_stock": return item.qty_nfe_stock ?? item.stock_ws ?? "";
