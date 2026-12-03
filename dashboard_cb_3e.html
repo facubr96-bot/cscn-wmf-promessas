@@ -1227,11 +1227,11 @@ function getShipKpiDefs() {
   const cb = plant === "cb";
   fc.push(
     { key: "ctl_sem_stock_ok", label: cb ? "Embarcar esta semana (c/ stock)" : "Vence na semana (c/ stock)", tone: "green",
-      test: i => embarcarSemanaQty(i) > 0, sum: i => embarcarSemanaQty(i),
-      tip: "PN com stock SAP e Past Due / Ship Date vencido ou ate " + wk + (cb ? " (desconta o que ja esta em transito)" : "") + ". Pecas = menor valor entre stock e necessidade." },
+      test: i => semanaNeed(i) > 0 && semanaSemStockQty(i) === 0, sum: i => semanaNeed(i),
+      tip: "PN cujo stock SAP ATENDE toda a quantidade de Past Due / Ship Date vencido ou ate " + wk + (cb ? " (desconta o que ja esta em transito)" : "") + ". Pecas = quantidade a embarcar." },
     { key: "ctl_sem_sem_stock", label: "Vai impactar (s/ stock)", tone: "red",
       test: i => semanaSemStockQty(i) > 0, sum: i => semanaSemStockQty(i),
-      tip: "PN com Past Due / Ship Date vencido ou ate " + wk + " que o stock SAP" + (cb ? " e o transito nao cobrem" : " nao cobre") + ". Pecas = quanto falta." },
+      tip: "PN com Past Due / Ship Date vencido ou ate " + wk + " cujo stock SAP" + (cb ? " (e o transito)" : "") + " NAO atende toda a quantidade (sem stock ou stock parcial). Pecas = quanto falta. Os dois cards somam o total com necessidade na semana." },
   );
   return { top, bottom, fc };
 }
