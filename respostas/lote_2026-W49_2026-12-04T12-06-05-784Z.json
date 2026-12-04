@@ -1,0 +1,83 @@
+{
+  "recibido_en_worker": "2026-12-04T12:06:05.784Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W49",
+  "total": 5,
+  "itens": [
+    {
+      "supplier_code": "FQJ97",
+      "part_number": "47705836",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "15/09/2026",
+      "nfe_enviada": "74774",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FQJ97",
+      "part_number": "47848830",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "15/09/2026",
+      "nfe_enviada": "74774",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FQJ97",
+      "part_number": "47849683",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "15/09/2026",
+      "nfe_enviada": "74774",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "FQJ97",
+      "part_number": "48194554",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": true,
+      "data_coleta": "15/09/2026",
+      "nfe_enviada": "74774",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BJD65",
+      "part_number": "47970260",
+      "data_promessa": "08/01/2027",
+      "qty_prometida": 10,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
