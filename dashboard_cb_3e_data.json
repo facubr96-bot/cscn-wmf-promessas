@@ -1,5 +1,5 @@
 {
-  "generated_at": "04/12/2026 14:24",
+  "generated_at": "04/12/2026 14:43",
   "today": "04/12/2026",
   "total_pn": 1927,
   "erp_release_cb": "20261202",
@@ -24827,9 +24827,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "287530",
-      "ultima_nfe_emitida_fecha": "31/08/2026",
-      "ultima_nfe_emitida_qty": 0.0,
+      "ultima_nfe_emitida_num": "294095",
+      "ultima_nfe_emitida_fecha": "04/12/2026",
+      "ultima_nfe_emitida_qty": 50.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Titon Facundo"
     },
@@ -52718,9 +52718,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "291954",
-      "ultima_nfe_emitida_fecha": "03/11/2026",
-      "ultima_nfe_emitida_qty": 39.0,
+      "ultima_nfe_emitida_num": "294095",
+      "ultima_nfe_emitida_fecha": "04/12/2026",
+      "ultima_nfe_emitida_qty": 44.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Titon Facundo"
     },
