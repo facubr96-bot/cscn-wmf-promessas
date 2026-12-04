@@ -1,5 +1,5 @@
 {
-  "generated_at": "04/12/2026 14:04",
+  "generated_at": "04/12/2026 14:24",
   "today": "04/12/2026",
   "total_pn": 1927,
   "erp_release_cb": "20261202",
@@ -27854,9 +27854,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "292372",
-      "ultima_nfe_emitida_fecha": "09/11/2026",
-      "ultima_nfe_emitida_qty": 2.0,
+      "ultima_nfe_emitida_num": "294085",
+      "ultima_nfe_emitida_fecha": "04/12/2026",
+      "ultima_nfe_emitida_qty": 43.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Titon Facundo"
     },
