@@ -2,7 +2,7 @@
   "supplier_code": "BPW72",
   "supplier_name": "CRONNOS IND E COM ART ELASTOMERICOS",
   "semana": "2026-W49",
-  "gerado_em": "04/12/2026 12:02",
+  "gerado_em": "05/12/2026 08:02",
   "itens": [
     {
       "part_number": "47846438",
@@ -15,8 +15,8 @@
       "sharepoint_reason": "",
       "acao_requerida": "Solicitar promessa",
       "past_due_wmf": 0,
-      "firm_jun_wmf": 27,
-      "firm_jul_wmf": 0,
+      "firm_jun_wmf": 17,
+      "firm_jul_wmf": 10,
       "ultima_nfe": "000061055-002",
       "ultima_nfe_origem": "3E",
       "semana": "2026-W49",
