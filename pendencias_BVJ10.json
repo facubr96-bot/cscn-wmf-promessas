@@ -2,7 +2,7 @@
   "supplier_code": "BVJ10",
   "supplier_name": "PROMETEON TYRE GROUP INDUSTRIA BRAS",
   "semana": "2026-W49",
-  "gerado_em": "04/12/2026 12:02",
+  "gerado_em": "05/12/2026 08:02",
   "itens": [
     {
       "part_number": "47384439",
@@ -16,7 +16,7 @@
       "acao_requerida": "Solicitar promessa",
       "past_due_wmf": 0,
       "firm_jun_wmf": 0,
-      "firm_jul_wmf": 38,
+      "firm_jul_wmf": 44,
       "ultima_nfe": "000229518-007",
       "ultima_nfe_origem": "3E",
       "semana": "2026-W49",
@@ -39,7 +39,7 @@
       "acao_requerida": "Solicitar promessa",
       "past_due_wmf": 0,
       "firm_jun_wmf": 0,
-      "firm_jul_wmf": 52,
+      "firm_jul_wmf": 76,
       "ultima_nfe": "000229518-007",
       "ultima_nfe_origem": "3E",
       "semana": "2026-W49",
