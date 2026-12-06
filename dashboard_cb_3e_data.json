@@ -1,5 +1,5 @@
 {
-  "generated_at": "05/12/2026 20:43",
+  "generated_at": "05/12/2026 21:03",
   "today": "05/12/2026",
   "total_pn": 1923,
   "erp_release_cb": "20261202",
@@ -392,8 +392,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "286882",
-        "280321",
-        "268499"
+        "280321"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -685,8 +684,7 @@
       "ultima_nfe_3e": "000272364-002",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "272364",
-        "268506"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -925,8 +923,7 @@
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
         "280321",
-        "271993",
-        "268500"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -1103,8 +1100,7 @@
       "ultima_nfe_3e": "000285932-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "285932",
-        "268506"
+        "285932"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -1339,8 +1335,7 @@
         "33216",
         "31289",
         "29714",
-        "28147",
-        "25354"
+        "28147"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -1469,8 +1464,7 @@
         "285912",
         "282390",
         "280321",
-        "268935",
-        "268500"
+        "268935"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -1953,8 +1947,7 @@
         "282294",
         "281057",
         "273746",
-        "271993",
-        "268500"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -2148,8 +2141,7 @@
         "28149",
         "26022",
         "26027",
-        "25690",
-        "25354"
+        "25690"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -3137,8 +3129,7 @@
         "278898",
         "278858",
         "277729",
-        "277549",
-        "268506"
+        "277549"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -3256,8 +3247,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "272364",
-        "271993",
-        "268506"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -3833,8 +3823,7 @@
       "ultima_nfe_3e": "000271993-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "271993",
-        "268506"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -4023,8 +4012,7 @@
         "284861",
         "283064",
         "282390",
-        "273746",
-        "268500"
+        "273746"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -5347,8 +5335,7 @@
         "30095",
         "28762",
         "28144",
-        "26023",
-        "25474"
+        "26023"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -5420,8 +5407,7 @@
         "25689",
         "25688",
         "25543",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -5717,8 +5703,7 @@
       "nfe_recebidas_3e": [
         "287145",
         "273746",
-        "271993",
-        "268506"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -5961,8 +5946,7 @@
         "29732",
         "28460",
         "26027",
-        "26024",
-        "25414"
+        "26024"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -6090,8 +6074,7 @@
         "30638",
         "29731",
         "27332",
-        "27330",
-        "25354"
+        "27330"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -6463,8 +6446,7 @@
         "28145",
         "27881",
         "26023",
-        "25690",
-        "25474"
+        "25690"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -6702,8 +6684,7 @@
         "285932",
         "284865",
         "273746",
-        "271993",
-        "268500"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -6947,8 +6928,7 @@
         "278898",
         "277549",
         "273746",
-        "271993",
-        "268506"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -7541,8 +7521,7 @@
       "ultima_nfe_3e": "000025543-010",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "25543",
-        "25354"
+        "25543"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -9644,8 +9623,7 @@
         "278898",
         "278858",
         "277729",
-        "277549",
-        "268506"
+        "277549"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -9704,8 +9682,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "287145",
-        "274897",
-        "268506"
+        "274897"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -10864,8 +10841,7 @@
         "28152",
         "28149",
         "28145",
-        "26027",
-        "25354"
+        "26027"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -10985,8 +10961,7 @@
         "31836",
         "31711",
         "30768",
-        "29720",
-        "25354"
+        "29720"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -11517,8 +11492,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "28144",
-        "28142",
-        "25412"
+        "28142"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -11779,8 +11753,7 @@
         "28141",
         "26280",
         "25543",
-        "25540",
-        "25475"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -12383,8 +12356,7 @@
         "29732",
         "28763",
         "28141",
-        "26024",
-        "25474"
+        "26024"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -12503,8 +12475,7 @@
         "285912",
         "283064",
         "278858",
-        "277729",
-        "268506"
+        "277729"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -13545,8 +13516,7 @@
         "282390",
         "282294",
         "281057",
-        "280321",
-        "268500"
+        "280321"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -13664,8 +13634,7 @@
       "ultima_nfe_3e": "000274897-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "274897",
-        "268499"
+        "274897"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -13850,8 +13819,7 @@
         "31287",
         "26024",
         "25543",
-        "25540",
-        "25475"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -14040,8 +14008,7 @@
         "30098",
         "26024",
         "25544",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -14166,8 +14133,7 @@
         "281057",
         "278858",
         "277729",
-        "272364",
-        "268500"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -14237,8 +14203,7 @@
         "28762",
         "28144",
         "26024",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -14298,8 +14263,7 @@
       "nfe_recebidas_3e": [
         "284865",
         "283064",
-        "280321",
-        "268500"
+        "280321"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -15608,8 +15572,7 @@
         "25690",
         "25688",
         "25543",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -16929,8 +16892,7 @@
       "ultima_nfe_3e": "000032962-010",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "32962",
-        "25354"
+        "32962"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -17115,8 +17077,7 @@
       "nfe_recebidas_3e": [
         "32053",
         "30959",
-        "29728",
-        "25354"
+        "29728"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -17297,8 +17258,7 @@
         "27061",
         "26027",
         "25689",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -18046,8 +18006,7 @@
       "nfe_recebidas_3e": [
         "285912",
         "282294",
-        "281057",
-        "268500"
+        "281057"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -19520,8 +19479,7 @@
       "nfe_recebidas_3e": [
         "33318",
         "31541",
-        "29720",
-        "25354"
+        "29720"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -19983,8 +19941,7 @@
         "282284",
         "280980",
         "272364",
-        "269698",
-        "268500"
+        "269698"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -20217,8 +20174,7 @@
       "ultima_nfe_3e": "000273746-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "273746",
-        "268500"
+        "273746"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -41304,8 +41260,7 @@
       "ultima_nfe_3e": "000272364-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "272364",
-        "268506"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -41720,9 +41675,7 @@
         "283064",
         "278898",
         "277549",
-        "272364",
-        "268506",
-        "268500"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -49292,8 +49245,7 @@
         "738510",
         "738357",
         "738208",
-        "735612",
-        "710079"
+        "735612"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -50540,8 +50492,7 @@
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
         "282437",
-        "274897",
-        "268500"
+        "274897"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -51616,9 +51567,7 @@
         "26023",
         "25689",
         "25543",
-        "25540",
-        "25475",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -51981,8 +51930,7 @@
         "282284",
         "280980",
         "278898",
-        "277549",
-        "268506"
+        "277549"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -53920,8 +53868,7 @@
         "28762",
         "28150",
         "26024",
-        "25542",
-        "25475"
+        "25542"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -55395,8 +55342,7 @@
         "32963",
         "30443",
         "30256",
-        "29728",
-        "25354"
+        "29728"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -55766,8 +55712,7 @@
         "28143",
         "27788",
         "26025",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -56309,8 +56254,7 @@
         "419970",
         "417981",
         "413203",
-        "403764",
-        "402608"
+        "403764"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -59975,8 +59919,7 @@
         "277729",
         "277549",
         "273746",
-        "271993",
-        "268500"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -63302,8 +63245,7 @@
         "721628",
         "718071",
         "713646",
-        "710335",
-        "710078"
+        "710335"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -66312,8 +66254,7 @@
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
         "274897",
-        "272364",
-        "268500"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -71507,8 +71448,7 @@
       "ultima_nfe_3e": "000273746-002",
       "ultima_nfe_3e_origem": "3E",
       "nfe_recebidas_3e": [
-        "273746",
-        "268506"
+        "273746"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -71689,8 +71629,7 @@
         "31285",
         "30955",
         "28141",
-        "26024",
-        "25354"
+        "26024"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -72226,8 +72165,7 @@
       "ultima_nfe_3e": "000271993-002",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "271993",
-        "268506"
+        "271993"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -72468,9 +72406,7 @@
         "27556",
         "27553",
         "27061",
-        "25540",
-        "25475",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -73130,8 +73066,7 @@
         "285932",
         "278858",
         "277729",
-        "272364",
-        "268500"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -75890,8 +75825,7 @@
         "273246",
         "272364",
         "269950",
-        "269698",
-        "268506"
+        "269698"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -75953,8 +75887,7 @@
         "285932",
         "285912",
         "278898",
-        "277549",
-        "268500"
+        "277549"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -76014,8 +75947,7 @@
       "nfe_recebidas_3e": [
         "31552",
         "30767",
-        "29717",
-        "25413"
+        "29717"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -76079,8 +76011,7 @@
         "282294",
         "281057",
         "280321",
-        "273746",
-        "268506"
+        "273746"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -76850,8 +76781,7 @@
         "30099",
         "29730",
         "29266",
-        "29265",
-        "25354"
+        "29265"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -77674,8 +77604,7 @@
       "nfe_recebidas_3e": [
         "287145",
         "271993",
-        "268722",
-        "268506"
+        "268722"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -79071,8 +79000,7 @@
         "278858",
         "277729",
         "277549",
-        "273746",
-        "268500"
+        "273746"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -79134,8 +79062,7 @@
         "282437",
         "282284",
         "280980",
-        "272364",
-        "268500"
+        "272364"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -81738,8 +81665,7 @@
         "428543",
         "426458",
         "421764",
-        "413203",
-        "402608"
+        "413203"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -83914,8 +83840,7 @@
         "215700",
         "215831",
         "214366",
-        "209923",
-        "208407"
+        "209923"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -84516,8 +84441,7 @@
       "nfe_recebidas_3e": [
         "32959",
         "31556",
-        "30956",
-        "25475"
+        "30956"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -84823,8 +84747,7 @@
         "540001",
         "532772",
         "530018",
-        "525955",
-        "511986"
+        "525955"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -87396,8 +87319,7 @@
         "26279",
         "26026",
         "25689",
-        "25540",
-        "25474"
+        "25540"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -90589,8 +90511,7 @@
       "nfe_recebidas_3e": [
         "27329",
         "26280",
-        "26277",
-        "25354"
+        "26277"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -91104,8 +91025,7 @@
         "26603",
         "26602",
         "26278",
-        "26023",
-        "25354"
+        "26023"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -93175,8 +93095,7 @@
         "713978",
         "713977",
         "713645",
-        "713393",
-        "710077"
+        "713393"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -97294,8 +97213,7 @@
         "417981",
         "413203",
         "407830",
-        "406941",
-        "402608"
+        "406941"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
