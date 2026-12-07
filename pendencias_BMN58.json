@@ -1,8 +1,8 @@
 {
   "supplier_code": "BMN58",
   "supplier_name": "METALURGICA IMAC LTDA",
-  "semana": "2026-W49",
-  "gerado_em": "06/12/2026 12:02",
+  "semana": "2026-W50",
+  "gerado_em": "07/12/2026 08:02",
   "itens": [
     {
       "part_number": "48069066",
@@ -19,7 +19,7 @@
       "firm_jul_wmf": 0,
       "ultima_nfe": "000148400-000",
       "ultima_nfe_origem": "3E",
-      "semana": "2026-W49",
+      "semana": "2026-W50",
       "data_promessa": "",
       "qty_prometida": "",
       "comentario": "Solicitar promessa.",
@@ -42,7 +42,7 @@
       "firm_jul_wmf": 0,
       "ultima_nfe": "000147877-000",
       "ultima_nfe_origem": "3E",
-      "semana": "2026-W49",
+      "semana": "2026-W50",
       "data_promessa": "",
       "qty_prometida": "",
       "comentario": "Solicitar promessa.",
@@ -65,7 +65,7 @@
       "firm_jul_wmf": 0,
       "ultima_nfe": "000148400-000",
       "ultima_nfe_origem": "3E",
-      "semana": "2026-W49",
+      "semana": "2026-W50",
       "data_promessa": "",
       "qty_prometida": "",
       "comentario": "Solicitar promessa.",
