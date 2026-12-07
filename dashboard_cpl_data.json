@@ -1,5 +1,5 @@
 {
-  "generated_at": "07/12/2026 08:41",
+  "generated_at": "07/12/2026 09:01",
   "today": "07/12/2026",
   "total": 461,
   "items": [
@@ -1724,7 +1724,7 @@
       "criticidad": "Critico",
       "reason": "System Error",
       "run_out_date": "09/04/2027",
-      "wmf_promise": "07/12/2026",
+      "wmf_promise": "08/01/2027",
       "created": "23/02/2026",
       "estado": "Finalizado",
       "planner": "Titon Facundo",
