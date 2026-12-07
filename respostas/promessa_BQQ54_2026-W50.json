@@ -1,0 +1,27 @@
+{
+  "supplier_code": "BQQ54",
+  "supplier_name": "PK CABLES DO BRASIL INDUSTRIAL E CO",
+  "semana": "2026-W50",
+  "enviado_em": "2026-12-07T12:26:21.798Z",
+  "itens": [
+    {
+      "part_number": "92173388",
+      "supplier_code": "BQQ54",
+      "supplier_name": "PK CABLES DO BRASIL INDUSTRIAL E CO",
+      "ship_date": "07/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000405094-001",
+      "semana": "2026-W50",
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "07/01/2027",
+      "qty_prometida": 5,
+      "comentario": "Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-12-07T12:26:21.941Z"
+}
