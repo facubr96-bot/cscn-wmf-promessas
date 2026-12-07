@@ -2,7 +2,7 @@
   "supplier_code": "BPJ57",
   "supplier_name": "TUPER SA",
   "semana": "2026-W50",
-  "enviado_em": "2026-12-07T16:11:02.992Z",
+  "enviado_em": "2026-12-07T16:11:25.775Z",
   "itens": [
     {
       "part_number": "47503568",
@@ -55,9 +55,9 @@
       "nfe_enviada": "172503",
       "qty_confirmada": null,
       "data_promessa": "15/12/2026",
-      "qty_prometida": 10,
+      "qty_prometida": 12,
       "comentario": "Promessa insuficiente para a necessidade atual. Favor informar complemento. Solicitar promessa."
     }
   ],
-  "recibido_en_worker": "2026-12-07T16:11:03.480Z"
+  "recibido_en_worker": "2026-12-07T16:11:25.773Z"
 }
