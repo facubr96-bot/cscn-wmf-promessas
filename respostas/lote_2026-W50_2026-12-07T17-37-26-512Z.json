@@ -1,0 +1,38 @@
+{
+  "recibido_en_worker": "2026-12-07T17:37:26.512Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W50",
+  "total": 2,
+  "itens": [
+    {
+      "supplier_code": "BPW70",
+      "part_number": "47863894",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "01/01/2026",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "DYY59",
+      "part_number": "92074204",
+      "data_promessa": "03/12/2026",
+      "qty_prometida": 47,
+      "entrega_confirmada": true,
+      "data_coleta": "25/09/2026",
+      "nfe_enviada": "77964",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Atraso do fornecedor",
+      "escalation_level": "NONE",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
