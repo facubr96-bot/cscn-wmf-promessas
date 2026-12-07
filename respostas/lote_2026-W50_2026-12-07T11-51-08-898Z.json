@@ -1,0 +1,68 @@
+{
+  "recibido_en_worker": "2026-12-07T11:51:08.898Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W50",
+  "total": 4,
+  "itens": [
+    {
+      "supplier_code": "BMX47",
+      "part_number": "47612065",
+      "data_promessa": "08/01/2027",
+      "qty_prometida": 20,
+      "entrega_confirmada": true,
+      "data_coleta": "14/09/2026",
+      "nfe_enviada": "288461",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BMX47",
+      "part_number": "84352821",
+      "data_promessa": "08/01/2027",
+      "qty_prometida": 6,
+      "entrega_confirmada": true,
+      "data_coleta": "31/08/2026",
+      "nfe_enviada": "287530",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BMX47",
+      "part_number": "86975514",
+      "data_promessa": "08/01/2027",
+      "qty_prometida": 16,
+      "entrega_confirmada": true,
+      "data_coleta": "24/08/2026",
+      "nfe_enviada": "286873",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BMX47",
+      "part_number": "92290350",
+      "data_promessa": "08/01/2027",
+      "qty_prometida": 20,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "",
+      "escalation_level": "",
+      "data_real_completed": "",
+      "comentario": ""
+    }
+  ]
+}
