@@ -1,8 +1,8 @@
 {
   "supplier_code": "BJJ86",
   "supplier_name": "SPAAL IND E COM DE JUNTAS LTDA",
-  "semana": "2026-W49",
-  "gerado_em": "06/12/2026 12:02",
+  "semana": "2026-W50",
+  "gerado_em": "07/12/2026 08:02",
   "itens": [
     {
       "part_number": "14437985",
@@ -19,7 +19,7 @@
       "firm_jul_wmf": 35,
       "ultima_nfe": "",
       "ultima_nfe_origem": "",
-      "semana": "2026-W49",
+      "semana": "2026-W50",
       "data_promessa": "",
       "qty_prometida": "",
       "comentario": "Solicitar promessa.",
