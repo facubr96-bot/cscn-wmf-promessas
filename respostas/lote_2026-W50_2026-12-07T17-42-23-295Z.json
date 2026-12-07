@@ -1,0 +1,38 @@
+{
+  "recibido_en_worker": "2026-12-07T17:42:23.295Z",
+  "editor": "Facundo Titon",
+  "semana": "2026-W50",
+  "total": 2,
+  "itens": [
+    {
+      "supplier_code": "BPW70",
+      "part_number": "47398809",
+      "data_promessa": "",
+      "qty_prometida": null,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "17/09/2026",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "01/01/2026",
+      "comentario": ""
+    },
+    {
+      "supplier_code": "BPW70",
+      "part_number": "324467A1",
+      "data_promessa": "",
+      "qty_prometida": 0,
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "previsao_saida_wmfbr": "",
+      "motivo_atraso": "Erro sistêmico",
+      "escalation_level": "",
+      "data_real_completed": "01/01/2026",
+      "comentario": ""
+    }
+  ]
+}
