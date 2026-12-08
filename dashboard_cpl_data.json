@@ -1,5 +1,5 @@
 {
-  "generated_at": "08/12/2026 10:21",
+  "generated_at": "08/12/2026 10:41",
   "today": "08/12/2026",
   "total": 461,
   "items": [
@@ -7532,7 +7532,7 @@
       "pn": "51679800",
       "supplier_code": "BNT57",
       "supplier_name": "ETHOS INDUSTRIAL LTDA",
-      "stock_wmf": 24.0,
+      "stock_wmf": null,
       "qty_transito": null,
       "qty_min": 12.0,
       "criticidad": "Hiper Critico",
@@ -7658,7 +7658,7 @@
       "pn": "87011009",
       "supplier_code": "BMX47",
       "supplier_name": "MAQUINAS SAZI LTDA",
-      "stock_wmf": null,
+      "stock_wmf": 6.0,
       "qty_transito": null,
       "qty_min": 7.0,
       "criticidad": "Critico",
@@ -8252,7 +8252,7 @@
       "pn": "48154770",
       "supplier_code": "DVN55",
       "supplier_name": "HENNINGS VEDACOES HIDRAULICAS LTDA.",
-      "stock_wmf": null,
+      "stock_wmf": 10.0,
       "qty_transito": null,
       "qty_min": 10.0,
       "criticidad": "Hiper Critico",
