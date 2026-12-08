@@ -1,5 +1,5 @@
 {
-  "generated_at": "08/12/2026 11:01",
+  "generated_at": "08/12/2026 11:21",
   "today": "08/12/2026",
   "total": 461,
   "items": [
@@ -7533,14 +7533,14 @@
       "supplier_code": "BNT57",
       "supplier_name": "ETHOS INDUSTRIAL LTDA",
       "stock_wmf": null,
-      "qty_transito": null,
+      "qty_transito": 24.0,
       "qty_min": 12.0,
       "criticidad": "Hiper Critico",
       "reason": "System Error",
       "run_out_date": "09/12/2026",
       "wmf_promise": "",
       "created": "26/10/2026",
-      "estado": "Aberto",
+      "estado": "Finalizado",
       "planner": "Vivian Strelow",
       "solicitante": "GUTIERREZ LUCIA (CNH)",
       "plant": "B1CB"
