@@ -1,5 +1,5 @@
 {
-  "generated_at": "09/12/2026 11:21",
+  "generated_at": "09/12/2026 11:41",
   "today": "09/12/2026",
   "total": 461,
   "items": [
@@ -8288,7 +8288,7 @@
       "pn": "91739656",
       "supplier_code": "BKR45",
       "supplier_name": "SULPLAST FIBRA DE VIDRO E TERMOPLST",
-      "stock_wmf": 240.0,
+      "stock_wmf": 160.0,
       "qty_transito": null,
       "qty_min": 80.0,
       "criticidad": "Hiper Critico",
