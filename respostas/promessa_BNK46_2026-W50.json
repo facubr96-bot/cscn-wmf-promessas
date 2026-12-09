@@ -1,0 +1,45 @@
+{
+  "supplier_code": "BNK46",
+  "supplier_name": "GRANEI METALURGICA DE AUTO PECAS LT",
+  "semana": "2026-W50",
+  "enviado_em": "2026-12-09T13:39:18.563Z",
+  "itens": [
+    {
+      "part_number": "4892925",
+      "supplier_code": "BNK46",
+      "supplier_name": "GRANEI METALURGICA DE AUTO PECAS LT",
+      "ship_date": "20/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000421764-001",
+      "semana": "2026-W50",
+      "entrega_confirmada": true,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "13/01/2027",
+      "qty_prometida": 100,
+      "comentario": "Solicitar promessa."
+    },
+    {
+      "part_number": "87307686",
+      "supplier_code": "BNK46",
+      "supplier_name": "GRANEI METALURGICA DE AUTO PECAS LT",
+      "ship_date": "04/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000428543-001",
+      "semana": "2026-W50",
+      "entrega_confirmada": true,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "13/01/2027",
+      "qty_prometida": 4,
+      "comentario": "Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-12-09T13:39:18.512Z"
+}
