@@ -1,5 +1,5 @@
 {
-  "generated_at": "09/12/2026 13:23",
+  "generated_at": "09/12/2026 13:43",
   "today": "09/12/2026",
   "total_pn": 1946,
   "erp_release_cb": "20261202",
@@ -97600,9 +97600,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "266031",
-      "ultima_nfe_emitida_fecha": "15/10/2026",
-      "ultima_nfe_emitida_qty": 8.0,
+      "ultima_nfe_emitida_num": "268419",
+      "ultima_nfe_emitida_fecha": "09/12/2026",
+      "ultima_nfe_emitida_qty": 13.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Vivian Strelow"
     },
