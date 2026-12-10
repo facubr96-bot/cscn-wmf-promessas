@@ -1,5 +1,5 @@
 {
-  "generated_at": "10/12/2026 04:04",
+  "generated_at": "10/12/2026 04:22",
   "today": "10/12/2026",
   "total_pn": 1951,
   "erp_release_cb": "20261208",
@@ -82234,8 +82234,8 @@
       "order_release_info": "PUR - CNHILA.C10931199",
       "shipment_code": "CNHILA.26418565",
       "destino_shipment": "WMF BRAZIL",
-      "status_p44": "En Transito",
-      "fecha_completed_p44": "",
+      "status_p44": "Completed",
+      "fecha_completed_p44": "09/12/2026",
       "ultima_nfe_cb": "WMF-003326",
       "ultima_nfe_3e": "000043870-000",
       "ultima_nfe_3e_origem": "3E",
