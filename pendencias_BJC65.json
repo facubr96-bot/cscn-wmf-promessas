@@ -2,7 +2,7 @@
   "supplier_code": "BJC65",
   "supplier_name": "FARINA SA COMPONENTES AUTOMOTIVOS",
   "semana": "2026-W50",
-  "gerado_em": "09/12/2026 12:02",
+  "gerado_em": "10/12/2026 08:02",
   "itens": [
     {
       "part_number": "87300082",
@@ -13,19 +13,19 @@
       "sharepoint_critico": false,
       "sharepoint_url": "",
       "sharepoint_reason": "",
-      "acao_requerida": "Promessa vencida - solicitar nova data",
+      "acao_requerida": "Solicitar promessa",
       "past_due_wmf": 29,
       "firm_jun_wmf": 48,
       "firm_jul_wmf": 48,
       "ultima_nfe": "000198427-010",
       "ultima_nfe_origem": "3E",
       "semana": "2026-W50",
-      "data_promessa": "04/12/2026",
-      "qty_prometida": 29,
-      "comentario": "Promessa vencida - solicitar nova data. Solicitar promessa.",
-      "entrega_confirmada": true,
-      "data_coleta": "28/08/2026",
-      "nfe_enviada": "198427"
+      "data_promessa": "",
+      "qty_prometida": "",
+      "comentario": "Solicitar promessa.",
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": ""
     }
   ]
 }
