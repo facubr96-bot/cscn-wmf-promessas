@@ -1,5 +1,5 @@
 {
-  "generated_at": "11/12/2026 10:02",
+  "generated_at": "11/12/2026 10:22",
   "today": "11/12/2026",
   "total_pn": 1953,
   "erp_release_cb": "20261209",
@@ -83262,7 +83262,7 @@
       "cor_qty_firm_next_month": 20.0,
       "wmf_qty_firm_current_month": 0.0,
       "wmf_qty_firm_next_month": 10.0,
-      "cpl": true,
+      "cpl": false,
       "entrega_confirmada": false,
       "data_coleta": "",
       "nfe_enviada": "",
