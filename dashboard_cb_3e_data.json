@@ -1,5 +1,5 @@
 {
-  "generated_at": "11/12/2026 09:02",
+  "generated_at": "11/12/2026 09:23",
   "today": "11/12/2026",
   "total_pn": 1953,
   "erp_release_cb": "20261209",
@@ -96212,9 +96212,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "280603",
-      "ultima_nfe_emitida_fecha": "27/05/2026",
-      "ultima_nfe_emitida_qty": 0.0,
+      "ultima_nfe_emitida_num": "284287",
+      "ultima_nfe_emitida_fecha": "10/12/2026",
+      "ultima_nfe_emitida_qty": 32.0,
       "ultima_nfe_emitida_unidad": "KG",
       "planejador": "Titon Facundo"
     },
@@ -96629,8 +96629,8 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "183246",
-      "ultima_nfe_emitida_fecha": "25/11/2026",
+      "ultima_nfe_emitida_num": "183605",
+      "ultima_nfe_emitida_fecha": "10/12/2026",
       "ultima_nfe_emitida_qty": 100.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Vivian Strelow"
@@ -102012,9 +102012,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "183473",
-      "ultima_nfe_emitida_fecha": "01/12/2026",
-      "ultima_nfe_emitida_qty": 10.0,
+      "ultima_nfe_emitida_num": "183603",
+      "ultima_nfe_emitida_fecha": "10/12/2026",
+      "ultima_nfe_emitida_qty": 40.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Vivian Strelow"
     },
@@ -111262,10 +111262,10 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "",
-      "ultima_nfe_emitida_fecha": "",
-      "ultima_nfe_emitida_qty": 0.0,
-      "ultima_nfe_emitida_unidad": "",
+      "ultima_nfe_emitida_num": "505283",
+      "ultima_nfe_emitida_fecha": "10/12/2026",
+      "ultima_nfe_emitida_qty": 10.0,
+      "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Titon Facundo"
     },
     {
