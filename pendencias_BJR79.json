@@ -2,7 +2,7 @@
   "supplier_code": "BJR79",
   "supplier_name": "GATES DO BRASIL INDUSTRIA E COMERCI",
   "semana": "2026-W50",
-  "gerado_em": "11/12/2026 08:02",
+  "gerado_em": "11/12/2026 12:02",
   "itens": [
     {
       "part_number": "421490",
@@ -39,8 +39,8 @@
       "acao_requerida": "Solicitar promessa",
       "past_due_wmf": 0,
       "firm_jun_wmf": 0,
-      "firm_jul_wmf": 30,
-      "ultima_nfe": "000731494-011",
+      "firm_jul_wmf": 15,
+      "ultima_nfe": "000731497-011",
       "ultima_nfe_origem": "3E",
       "semana": "2026-W50",
       "data_promessa": "",
