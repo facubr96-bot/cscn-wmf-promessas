@@ -1,0 +1,31 @@
+{
+  "supplier_code": "BNJ10",
+  "supplier_name": "V S DE LIMA & CIA LTDA",
+  "semana": "2026-W50",
+  "gerado_em": "12/12/2026 08:02",
+  "itens": [
+    {
+      "part_number": "91706292",
+      "supplier_code": "BNJ10",
+      "supplier_name": "V S DE LIMA & CIA LTDA",
+      "ship_date": "26/01/2027",
+      "impact": "4",
+      "sharepoint_critico": false,
+      "sharepoint_url": "",
+      "sharepoint_reason": "",
+      "acao_requerida": "Solicitar promessa",
+      "past_due_wmf": 0,
+      "firm_jun_wmf": 0,
+      "firm_jul_wmf": 60,
+      "ultima_nfe": "000189280-001",
+      "ultima_nfe_origem": "3E",
+      "semana": "2026-W50",
+      "data_promessa": "",
+      "qty_prometida": "",
+      "comentario": "Solicitar promessa.",
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": ""
+    }
+  ]
+}
