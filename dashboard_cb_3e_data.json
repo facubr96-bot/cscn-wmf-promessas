@@ -1,5 +1,5 @@
 {
-  "generated_at": "12/12/2026 20:42",
+  "generated_at": "12/12/2026 21:02",
   "today": "12/12/2026",
   "total_pn": 1951,
   "erp_release_cb": "20261209",
@@ -23468,8 +23468,7 @@
         "62305",
         "61702",
         "61105",
-        "60524",
-        "60364"
+        "60524"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -23534,8 +23533,7 @@
         "61829",
         "61560",
         "61105",
-        "60524",
-        "60364"
+        "60524"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -47463,8 +47461,7 @@
         "74505",
         "74303",
         "73528",
-        "73017",
-        "72986"
+        "73017"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -103388,8 +103385,7 @@
         "77961",
         "77662",
         "77252",
-        "75224",
-        "72985"
+        "75224"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105264,8 +105260,7 @@
         "74644",
         "74505",
         "73876",
-        "73528",
-        "72961"
+        "73528"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105328,8 +105323,7 @@
         "77661",
         "77254",
         "75750",
-        "73747",
-        "72961"
+        "73747"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105391,8 +105385,7 @@
         "77662",
         "77252",
         "75749",
-        "73068",
-        "72985"
+        "73068"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105464,9 +105457,7 @@
         "74781",
         "74644",
         "73796",
-        "73528",
-        "72986",
-        "72961"
+        "73528"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105528,8 +105519,7 @@
         "77661",
         "77254",
         "75750",
-        "73068",
-        "72985"
+        "73068"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -105764,8 +105754,7 @@
       "ultima_nfe_3e": "000018183-005",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "18183",
-        "17169"
+        "18183"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
