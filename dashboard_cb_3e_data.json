@@ -1,5 +1,5 @@
 {
-  "generated_at": "14/12/2026 10:22",
+  "generated_at": "14/12/2026 10:42",
   "today": "14/12/2026",
   "total_pn": 1951,
   "erp_release_cb": "20261209",
@@ -2949,9 +2949,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "285932",
-      "ultima_nfe_emitida_fecha": "30/10/2026",
-      "ultima_nfe_emitida_qty": 7.0,
+      "ultima_nfe_emitida_num": "288247",
+      "ultima_nfe_emitida_fecha": "14/12/2026",
+      "ultima_nfe_emitida_qty": 300.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Vivian Strelow"
     },
@@ -9754,9 +9754,9 @@
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
-      "ultima_nfe_emitida_num": "287145",
-      "ultima_nfe_emitida_fecha": "24/11/2026",
-      "ultima_nfe_emitida_qty": 900.0,
+      "ultima_nfe_emitida_num": "288247",
+      "ultima_nfe_emitida_fecha": "14/12/2026",
+      "ultima_nfe_emitida_qty": 523.0,
       "ultima_nfe_emitida_unidad": "PC",
       "planejador": "Vivian Strelow"
     },
