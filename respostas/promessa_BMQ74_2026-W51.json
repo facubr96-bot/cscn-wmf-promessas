@@ -1,0 +1,63 @@
+{
+  "supplier_code": "BMQ74",
+  "supplier_name": "TECPARTS DO BRASIL INDUSTRIA E COME",
+  "semana": "2026-W51",
+  "enviado_em": "2026-12-14T11:52:57.297Z",
+  "itens": [
+    {
+      "part_number": "84485310",
+      "supplier_code": "BMQ74",
+      "supplier_name": "TECPARTS DO BRASIL INDUSTRIA E COME",
+      "ship_date": "06/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000177592-001",
+      "semana": "2026-W51",
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "06/01/2027",
+      "qty_prometida": 5,
+      "comentario": "Solicitar promessa."
+    },
+    {
+      "part_number": "87645102",
+      "supplier_code": "BMQ74",
+      "supplier_name": "TECPARTS DO BRASIL INDUSTRIA E COME",
+      "ship_date": "13/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000179382-001",
+      "semana": "2026-W51",
+      "entrega_confirmada": true,
+      "data_coleta": "01/12/2026",
+      "nfe_enviada": "",
+      "qty_confirmada": 80,
+      "data_promessa": "13/01/2027",
+      "qty_prometida": 80,
+      "comentario": "Solicitar promessa."
+    },
+    {
+      "part_number": "91746555",
+      "supplier_code": "BMQ74",
+      "supplier_name": "TECPARTS DO BRASIL INDUSTRIA E COME",
+      "ship_date": "20/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000179382-001",
+      "semana": "2026-W51",
+      "entrega_confirmada": true,
+      "data_coleta": "01/12/2026",
+      "nfe_enviada": "",
+      "qty_confirmada": 144,
+      "data_promessa": "20/01/2027",
+      "qty_prometida": 72,
+      "comentario": "Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-12-14T11:52:57.384Z"
+}
