@@ -1,5 +1,5 @@
 {
-  "generated_at": "14/12/2026 21:02",
+  "generated_at": "14/12/2026 21:22",
   "today": "14/12/2026",
   "total_pn": 1951,
   "erp_release_cb": "20261209",
@@ -18,7 +18,7 @@
       "nombre": "Harbin",
       "estado": "active",
       "release_cb": "20261208",
-      "release_3e": "2026110976",
+      "release_3e": "2026121423",
       "historico_desde": "04/11/2026"
     },
     {
@@ -117616,7 +117616,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -117732,7 +117732,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -117848,7 +117848,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118137,7 +118137,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118196,7 +118196,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118255,7 +118255,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118314,7 +118314,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118487,7 +118487,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": false
+      "sin_schedule_proveedor": true
     },
     {
       "planta": "B1HR",
@@ -118715,7 +118715,7 @@
       "ultima_nfe_emitida_qty": 0.0,
       "ultima_nfe_emitida_unidad": "",
       "planejador": "Vivian Strelow",
-      "sin_schedule_proveedor": true
+      "sin_schedule_proveedor": false
     }
   ]
 }
