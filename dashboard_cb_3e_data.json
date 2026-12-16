@@ -1,5 +1,5 @@
 {
-  "generated_at": "16/12/2026 09:02",
+  "generated_at": "16/12/2026 09:22",
   "today": "16/12/2026",
   "total_pn": 1950,
   "erp_release_cb": "20261209",
@@ -39806,9 +39806,10 @@
       "status_p44": "Completed",
       "fecha_completed_p44": "14/12/2026",
       "ultima_nfe_cb": "",
-      "ultima_nfe_3e": "000322880-003",
+      "ultima_nfe_3e": "000323545-003",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
+        "323545",
         "322880",
         "322620"
       ],
