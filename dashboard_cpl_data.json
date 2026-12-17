@@ -1,5 +1,5 @@
 {
-  "generated_at": "17/12/2026 12:00",
+  "generated_at": "17/12/2026 12:20",
   "today": "17/12/2026",
   "total": 461,
   "items": [
@@ -7430,7 +7430,7 @@
       "criticidad": "Critico",
       "reason": "Past Due",
       "run_out_date": "18/03/2027",
-      "wmf_promise": "",
+      "wmf_promise": "26/01/2027",
       "created": "19/10/2026",
       "estado": "Finalizado",
       "planner": "VIVIAN STRELOW",
