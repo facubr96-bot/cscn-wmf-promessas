@@ -1,5 +1,5 @@
 {
-  "generated_at": "18/12/2026 20:42",
+  "generated_at": "18/12/2026 21:02",
   "today": "18/12/2026",
   "total_pn": 1943,
   "erp_release_cb": "20261216",
@@ -18905,8 +18905,7 @@
         "660512",
         "654191",
         "643864",
-        "636963",
-        "631228"
+        "636963"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -19862,8 +19861,7 @@
       "nfe_recebidas_3e": [
         "624265",
         "613692",
-        "609720",
-        "599860"
+        "609720"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -21858,8 +21856,7 @@
         "680591",
         "674701",
         "669277",
-        "666184",
-        "631228"
+        "666184"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -22847,8 +22844,7 @@
         "613692",
         "611950",
         "609720",
-        "605082",
-        "599860"
+        "605082"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -26738,8 +26734,7 @@
         "624265",
         "621264",
         "611950",
-        "605082",
-        "599860"
+        "605082"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -27791,8 +27786,7 @@
       "ultima_nfe_3e": "000609720-002",
       "ultima_nfe_3e_origem": "SAP",
       "nfe_recebidas_3e": [
-        "609720",
-        "599860"
+        "609720"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -63408,8 +63402,7 @@
         "684199",
         "669277",
         "666184",
-        "640214",
-        "631228"
+        "640214"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -68241,8 +68234,7 @@
         "621264",
         "619830",
         "613692",
-        "611950",
-        "599860"
+        "611950"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -98976,8 +98968,7 @@
         "893849",
         "893242",
         "892466",
-        "892464",
-        "890020"
+        "892464"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
@@ -99800,8 +99791,7 @@
         "76346",
         "75007",
         "73182",
-        "49365",
-        "46106"
+        "49365"
       ],
       "fornecedor_novo": false,
       "fornecedor_anterior": "",
