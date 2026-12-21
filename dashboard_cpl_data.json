@@ -1,5 +1,5 @@
 {
-  "generated_at": "21/12/2026 08:40",
+  "generated_at": "21/12/2026 09:00",
   "today": "21/12/2026",
   "total": 461,
   "items": [
@@ -410,7 +410,7 @@
       "criticidad": "Critico",
       "reason": "Drop In",
       "run_out_date": "04/03/2027",
-      "wmf_promise": "30/12/2026",
+      "wmf_promise": "13/01/2027",
       "created": "02/12/2025",
       "estado": "Finalizado",
       "planner": "Titon Facundo",
@@ -1850,7 +1850,7 @@
       "criticidad": "Normal",
       "reason": "Past Due",
       "run_out_date": "04/03/2027",
-      "wmf_promise": "30/12/2026",
+      "wmf_promise": "13/01/2027",
       "created": "27/02/2026",
       "estado": "Finalizado",
       "planner": "Titon Facundo",
@@ -5990,7 +5990,7 @@
       "criticidad": "Hiper Critico",
       "reason": "Past Due",
       "run_out_date": "04/03/2027",
-      "wmf_promise": "30/12/2026",
+      "wmf_promise": "13/01/2027",
       "created": "25/09/2026",
       "estado": "Finalizado",
       "planner": "Titon Facundo",
