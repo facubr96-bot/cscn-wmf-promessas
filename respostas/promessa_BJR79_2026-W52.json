@@ -1,0 +1,27 @@
+{
+  "supplier_code": "BJR79",
+  "supplier_name": "GATES DO BRASIL INDUSTRIA E COMERCI",
+  "semana": "2026-W52",
+  "enviado_em": "2026-12-21T11:37:38.071Z",
+  "itens": [
+    {
+      "part_number": "84390751",
+      "supplier_code": "BJR79",
+      "supplier_name": "GATES DO BRASIL INDUSTRIA E COMERCI",
+      "ship_date": "23/12/2026",
+      "past_due_wmf": false,
+      "firm_jun_wmf": true,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000731494-011",
+      "semana": "2026-W52",
+      "entrega_confirmada": true,
+      "data_coleta": "28/10/2026",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "",
+      "qty_prometida": 1,
+      "comentario": "Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-12-21T11:37:38.518Z"
+}
