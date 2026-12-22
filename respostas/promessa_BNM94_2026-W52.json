@@ -1,0 +1,45 @@
+{
+  "supplier_code": "BNM94",
+  "supplier_name": "PARKER HANNIFIN INDUSTRIA E COMERCI",
+  "semana": "2026-W52",
+  "enviado_em": "2026-12-22T16:42:43.807Z",
+  "itens": [
+    {
+      "part_number": "380740A1",
+      "supplier_code": "BNM94",
+      "supplier_name": "PARKER HANNIFIN INDUSTRIA E COMERCI",
+      "ship_date": "25/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000397789-090",
+      "semana": "2026-W52",
+      "entrega_confirmada": false,
+      "data_coleta": "09/10/2026",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "25/01/2027",
+      "qty_prometida": 50,
+      "comentario": "Solicitar promessa."
+    },
+    {
+      "part_number": "84994450",
+      "supplier_code": "BNM94",
+      "supplier_name": "PARKER HANNIFIN INDUSTRIA E COMERCI",
+      "ship_date": "20/01/2027",
+      "past_due_wmf": false,
+      "firm_jun_wmf": false,
+      "firm_jul_wmf": true,
+      "ultima_nfe": "000378655-090",
+      "semana": "2026-W52",
+      "entrega_confirmada": false,
+      "data_coleta": "",
+      "nfe_enviada": "",
+      "qty_confirmada": null,
+      "data_promessa": "20/01/2027",
+      "qty_prometida": 40,
+      "comentario": "Solicitar promessa."
+    }
+  ],
+  "recibido_en_worker": "2026-12-22T16:42:46.633Z"
+}
