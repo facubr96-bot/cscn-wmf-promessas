@@ -1,5 +1,5 @@
 {
-  "generated_at": "22/12/2026 21:02",
+  "generated_at": "22/12/2026 21:22",
   "today": "22/12/2026",
   "total_pn": 1943,
   "erp_release_cb": "20261216",
@@ -17,7 +17,7 @@
       "codigo": "B1HR",
       "nombre": "Harbin",
       "estado": "active",
-      "release_cb": "20261215",
+      "release_cb": "20261222",
       "release_3e": "2026121423",
       "historico_desde": "04/11/2026"
     },
