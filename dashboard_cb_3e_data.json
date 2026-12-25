@@ -1,5 +1,5 @@
 {
-  "generated_at": "25/12/2026 08:02",
+  "generated_at": "25/12/2026 08:22",
   "today": "25/12/2026",
   "total_pn": 1922,
   "erp_release_cb": "20261223",
@@ -98754,7 +98754,7 @@
     {
       "planta": "B1CB",
       "pn": "91823685",
-      "impacto": "4",
+      "impacto": "3",
       "run_out_date": "19/02/2027",
       "supplier_code": "BQQ54",
       "supplier_name": "PK CABLES DO BRASIL INDUSTRIAL E CO",
