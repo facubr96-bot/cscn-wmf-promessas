@@ -1,5 +1,5 @@
 {
-  "generated_at": "31/12/2026 08:02",
+  "generated_at": "31/12/2026 08:22",
   "today": "31/12/2026",
   "total_pn": 1914,
   "erp_release_cb": "20261223",
@@ -19993,7 +19993,7 @@
     {
       "planta": "B1CB",
       "pn": "47399711",
-      "impacto": "1",
+      "impacto": "3",
       "run_out_date": "01/02/2027",
       "supplier_code": "BJG54",
       "supplier_name": "METALURGICA HASSMANN S/A",
