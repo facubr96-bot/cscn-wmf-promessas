@@ -1,5 +1,5 @@
 {
-  "generated_at": "01/01/2027 08:00",
+  "generated_at": "01/01/2027 08:20",
   "today": "01/01/2027",
   "total": 461,
   "items": [
@@ -3271,7 +3271,7 @@
       "qty_min": 40.0,
       "criticidad": "Critico",
       "reason": "Past Due",
-      "run_out_date": "07/04/2027",
+      "run_out_date": "08/04/2027",
       "wmf_promise": "",
       "created": "20/05/2026",
       "estado": "Finalizado",
@@ -5575,7 +5575,7 @@
       "qty_min": 26.0,
       "criticidad": "Critico",
       "reason": "Past Due",
-      "run_out_date": "07/04/2027",
+      "run_out_date": "08/04/2027",
       "wmf_promise": "",
       "created": "08/09/2026",
       "estado": "Finalizado",
@@ -8203,7 +8203,7 @@
       "qty_min": 500.0,
       "criticidad": "Critico",
       "reason": "Past Due",
-      "run_out_date": "10/03/2027",
+      "run_out_date": "19/03/2027",
       "wmf_promise": "",
       "created": "13/11/2026",
       "estado": "Finalizado",
